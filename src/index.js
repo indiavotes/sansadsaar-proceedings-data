@@ -16,6 +16,21 @@
 // Diagnosed 2026-05-16 11:45 UTC; the fix is this single Worker
 // wrapping the assets handler.
 
+const BIG_FILES = new Set(["/netas-data.tar.gz"]);
+const RAW_BASE = "https://raw.githubusercontent.com/indiavotes/sansadsaar-proceedings-data/main/docs";
+
+async function fetchFromGitHub(pathname, method) {
+  const upstream = await fetch(RAW_BASE + pathname, { method, cf: { cacheTtl: 3600, cacheEverything: true } });
+  const headers = new Headers();
+  headers.set("Content-Type", "application/gzip");
+  for (const h of ["Content-Length", "ETag", "Last-Modified"]) {
+    const v = upstream.headers.get(h);
+    if (v) headers.set(h, v);
+  }
+  headers.set("Cache-Control", "public, max-age=3600");
+  return new Response(upstream.body, { status: upstream.status, headers });
+}
+
 export default {
   async fetch(request, env, ctx) {
     // Cheap preflight handler — never reach the assets fetch for OPTIONS.
@@ -32,9 +47,14 @@ export default {
       });
     }
 
-    // Delegate to the assets server. The ASSETS binding is configured
-    // in wrangler.toml as `[assets] binding = "ASSETS"`.
-    const response = await env.ASSETS.fetch(request);
+    // netas-data.tar.gz is over the 25 MiB Workers asset cap, so docs/.assetsignore keeps it out of
+    // the upload and this Worker streams it from the public repo on GitHub (same URL for consumers).
+    // Every cf-sync deploy failed on this file from 22 Nov to 3 Dec 2026.
+    const url = new URL(request.url);
+    const fromGitHub = BIG_FILES.has(url.pathname);
+    const response = fromGitHub
+      ? await fetchFromGitHub(url.pathname, request.method)
+      : await env.ASSETS.fetch(request);
 
     // Clone response so we can mutate headers (CF responses are immutable
     // by default).

@@ -1,0 +1,3 @@
+# Files kept out of the Workers asset upload (25 MiB per-file cap).
+# src/index.js serves them from the repo on GitHub instead.
+netas-data.tar.gz

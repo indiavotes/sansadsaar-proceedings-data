@@ -1,5 +1,5 @@
 {
-  "audited_at": "2026-12-03T20:22:30Z",
+  "audited_at": "2026-12-08T06:37:12Z",
   "totals": {
     "ls_records": 58769,
     "ls_with_text": 58754,
@@ -7,8 +7,8 @@
     "ls_error_retryable": 0,
     "ls_never_attempted": 0,
     "rs_sitting_days": 1740,
-    "rs_version_units": 2433,
-    "rs_with_text": 2432,
+    "rs_version_units": 2434,
+    "rs_with_text": 2433,
     "rs_pypdf_empty_awaiting_ocr": 0,
     "rs_pypdf_error_retryable": 1,
     "rs_ocr_failed_permanent": 0,

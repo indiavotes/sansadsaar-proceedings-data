@@ -4,14 +4,14 @@
   "r2_origin": null,
   "schema": 2,
   "totals": {
-    "records_with_text": 142214,
-    "shards": 2026,
+    "records_with_text": 142218,
+    "shards": 2028,
     "r2_fallback": 0,
-    "total_text_bytes": 0,
+    "total_text_bytes": 290160,
     "missing_files": 0,
     "skipped_oversize_no_r2": 0,
     "from_existing_shards": 142214,
-    "txt_files_removed": 0
+    "txt_files_removed": 4
   },
   "shard_stride": 250,
   "shards": [
@@ -10144,6 +10144,16 @@
       "file": "texts-rs-RS271-2026-08-13-0000.json",
       "count": 2,
       "bytes": 138129
+    },
+    {
+      "file": "texts-rs-RS272-2026-12-21-0000.json",
+      "count": 2,
+      "bytes": 147086
+    },
+    {
+      "file": "texts-rs-RS272-2026-12-22-0000.json",
+      "count": 2,
+      "bytes": 147842
     }
   ]
 }

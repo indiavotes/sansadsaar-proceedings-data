@@ -3,6 +3,24 @@
     {
       "house": "rs",
       "session": 272,
+      "date_iso": "2026-12-23",
+      "date": "23/12/2026",
+      "type": "STARRED",
+      "pdf_url": "https://sansad.in/getFile/UploadedFiles/Questions/QuestionsList/272/English_20261223_SQ LIST 231226.pdf?source=rscms",
+      "subject": "Rajya Sabha · Session 272 · 23/12/2026 · Starred"
+    },
+    {
+      "house": "rs",
+      "session": 272,
+      "date_iso": "2026-12-23",
+      "date": "23/12/2026",
+      "type": "UNSTARRED",
+      "pdf_url": "https://sansad.in/getFile/UploadedFiles/Questions/QuestionsList/272/English_20261223_UQ list for 231226.pdf?source=rscms",
+      "subject": "Rajya Sabha · Session 272 · 23/12/2026 · Unstarred"
+    },
+    {
+      "house": "rs",
+      "session": 272,
       "date_iso": "2026-12-22",
       "date": "22/12/2026",
       "type": "STARRED",
@@ -37,7 +55,7 @@
       "subject": "Rajya Sabha · Session 272 · 21/12/2026 · Unstarred"
     }
   ],
-  "count": 4,
+  "count": 6,
   "house": "rs",
   "bucket": "rs-RS272"
 }

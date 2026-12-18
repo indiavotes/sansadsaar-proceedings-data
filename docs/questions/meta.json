@@ -1,7 +1,7 @@
 {
   "phase": "derive",
-  "generated_at": "2026-12-18T14:32:07Z",
-  "elapsed_s": 96.9,
+  "generated_at": "2026-12-18T19:22:19Z",
+  "elapsed_s": 74.6,
   "totals": {
     "ls": 247775,
     "rs": 2817
@@ -6436,10 +6436,10 @@
     "ls_records": 247775,
     "ls_with_text": 148745,
     "ls_pypdf_empty_awaiting_ocr": 5815,
-    "ls_pypdf_error_retryable": 8597,
-    "ls_download_failed_retryable": 26427,
+    "ls_pypdf_error_retryable": 8712,
+    "ls_download_failed_retryable": 26859,
     "ls_ocr_failed_permanent": 0,
-    "ls_never_attempted": 58191,
+    "ls_never_attempted": 57644,
     "rs_records": 2817,
     "rs_with_text": 2752,
     "rs_pypdf_empty_awaiting_ocr": 31,

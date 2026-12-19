@@ -1,13 +1,13 @@
 {
-  "audited_at": "2026-12-18T23:10:20Z",
+  "audited_at": "2026-12-19T02:45:04Z",
   "totals": {
     "ls_records": 247775,
     "ls_with_text": 148745,
     "ls_pypdf_empty_awaiting_ocr": 5815,
-    "ls_pypdf_error_retryable": 8738,
-    "ls_download_failed_retryable": 27293,
+    "ls_pypdf_error_retryable": 8697,
+    "ls_download_failed_retryable": 27687,
     "ls_ocr_failed_permanent": 0,
-    "ls_never_attempted": 57184,
+    "ls_never_attempted": 56831,
     "rs_records": 2817,
     "rs_with_text": 2752,
     "rs_pypdf_empty_awaiting_ocr": 31,

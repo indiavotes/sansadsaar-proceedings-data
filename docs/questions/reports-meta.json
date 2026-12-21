@@ -1,12 +1,16 @@
 {
-  "generated_at": "2026-12-18T01:18:28Z",
+  "generated_at": "2026-12-21T19:46:28Z",
   "shard_size": 2500,
   "totals": {
-    "ls": 247775,
-    "rs": 2817
+    "ls": 248025,
+    "rs": 2819
   },
   "shards": {
     "ls": [
+      {
+        "file": "reports-ls-LS18-S9.json",
+        "count": 250
+      },
       {
         "file": "reports-ls-LS18-S8.json",
         "count": 4500
@@ -215,7 +219,7 @@
     "rs": [
       {
         "file": "reports-rs-RS272.json",
-        "count": 8
+        "count": 10
       },
       {
         "file": "reports-rs-RS271.json",

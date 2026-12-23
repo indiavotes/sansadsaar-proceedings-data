@@ -333,6 +333,334 @@
       "house": "ls",
       "lok_sabha": 18,
       "session": 9,
+      "question_no": 21,
+      "type": "STARRED",
+      "subject": "Pradhan Mantri Matsya Sampada Yojana",
+      "members": [
+        "Shri Arun Kumar Sagar"
+      ],
+      "ministry": "FISHERIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS21_BtzrUE.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AS21_BtzrUE.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 22,
+      "type": "STARRED",
+      "subject": "Pradhan Mantri Viksit Gram Swaraj Yojana",
+      "members": [
+        "Shri Trivendra Singh Rawat",
+        "Shri Khagen Murmu"
+      ],
+      "ministry": "PANCHAYATI RAJ",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS22_zsS4qG.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AS22_zsS4qG.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 23,
+      "type": "STARRED",
+      "subject": "MANAS Helpline",
+      "members": [
+        "Shri Captain Brijesh Chowta"
+      ],
+      "ministry": "HOME AFFAIRS",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS23_7NtLTz.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AS23_7NtLTz.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 24,
+      "type": "STARRED",
+      "subject": "First International Maize Conference",
+      "members": [
+        "Dr. Prabha Mallikarjun"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS24_R4rexQ.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AS24_R4rexQ.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 25,
+      "type": "STARRED",
+      "subject": "Horticulture Projects under National Horticulture Board",
+      "members": [
+        "Shri G Lakshminarayana"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS25_kNYsTi.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AS25_kNYsTi.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 26,
+      "type": "STARRED",
+      "subject": "Assistance for Horticulture Development in Assam",
+      "members": [
+        "Shri Amarsing Tisso"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS26_oqkQNm.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AS26_oqkQNm.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 27,
+      "type": "STARRED",
+      "subject": "Cage Culture Technology",
+      "members": [
+        "Shri Eatala Rajender"
+      ],
+      "ministry": "FISHERIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS27_uRE9ID.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AS27_uRE9ID.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 28,
+      "type": "STARRED",
+      "subject": "Functioning of DISHA Committees in Maharashtra",
+      "members": [
+        "Dr. Bachhav Shobha Dinesh"
+      ],
+      "ministry": "RURAL DEVELOPMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS28_Bt5VPe.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AS28_Bt5VPe.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 29,
+      "type": "STARRED",
+      "subject": "Pradhan Mantri Kisan Maan Dhan Yojana",
+      "members": [
+        "Dr. Manna Lal Rawat",
+        "Dr. Sanjay Jaiswal"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS29_HHm344.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AS29_HHm344.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 30,
+      "type": "STARRED",
+      "subject": "Natural Farming Model of Andhra Pradesh",
+      "members": [
+        "Dr. D. Purandeswari"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS30_4kADmt.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AS30_4kADmt.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 31,
+      "type": "STARRED",
+      "subject": "Support to Chicory Farmers of Uttar Pradesh",
+      "members": [
+        "Shri Devesh Shakya"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS31_Akt5mO.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AS31_Akt5mO.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 32,
+      "type": "STARRED",
+      "subject": "Rashtriya Gokul Mission",
+      "members": [
+        "Smt. Shobhanaben Mahendrasinh Baraiya"
+      ],
+      "ministry": "FISHERIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS32_B79cOs.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AS32_B79cOs.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 33,
+      "type": "STARRED",
+      "subject": "Market Intervention Scheme and Agriculture Infrastructure Fund",
+      "members": [
+        "Shri Ravindra Dattaram Waikar",
+        "Shri Sanjay Uttamrao Deshmukh"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS33_TueuIf.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AS33_TueuIf.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 34,
+      "type": "STARRED",
+      "subject": "Khet Bachao Abhiyan-Rabi 2026",
+      "members": [
+        "Shri Chandra Prakash Choudhary",
+        "Shri Pratap Chandra Sarangi"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS34_tjFoj2.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AS34_tjFoj2.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 35,
+      "type": "STARRED",
+      "subject": "Support for Makhana Cultivation",
+      "members": [
+        "Shri Rajesh Verma",
+        "Shri Arun Bharti"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS35_fSgsh2.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AS35_fSgsh2.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 36,
+      "type": "STARRED",
+      "subject": "PM-KISAN and FPOs",
+      "members": [
+        "Shri C N Annadurai",
+        "Dr. Rani Srikumar"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS36_SlIozb.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AS36_SlIozb.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 37,
+      "type": "STARRED",
+      "subject": "Export of Goods and Services from Rajasthan",
+      "members": [
+        "Shri Brijendra Singh Ola"
+      ],
+      "ministry": "COMMERCE AND INDUSTRY",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS37_8pbkzE.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AS37_8pbkzE.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 38,
+      "type": "STARRED",
+      "subject": "Assistance for Drought in Maharashtra",
+      "members": [
+        "Shri Rajabhau Parag Prakash Waje"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS38_6SFCHt.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AS38_6SFCHt.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 39,
+      "type": "STARRED",
+      "subject": "National Cooperative Development Corporation",
+      "members": [
+        "Shri Jagdambika Pal",
+        "Shri Hasmukhbhai Somabhai Patel"
+      ],
+      "ministry": "COOPERATION",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS39_TIDlOG.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AS39_TIDlOG.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 40,
+      "type": "STARRED",
+      "subject": "Development Council for Textile Industry",
+      "members": [
+        "Shri Ramesh Awasthi",
+        "Shri Ravindra Shukla Alias Ravi Kishan"
+      ],
+      "ministry": "TEXTILES",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS40_K459vv.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AS40_K459vv.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
       "question_no": 1,
       "type": "UNSTARRED",
       "subject": "Status of Higher Educational Institutions in Haryana",
@@ -4185,9 +4513,3840 @@
       "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU230_AvyNV4.pdf?source=lsapps",
       "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU230_AvyNV4.pdf?source=lsapps",
       "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 231,
+      "type": "UNSTARRED",
+      "subject": "White Revolution 2.0",
+      "members": [
+        "Shri Shivmangal Singh Tomar"
+      ],
+      "ministry": "FISHERIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU231_pgjuII.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU231_pgjuII.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 232,
+      "type": "UNSTARRED",
+      "subject": "PM E-DRIVE Incentives for Electric Trucks",
+      "members": [
+        "Km. Sudha R"
+      ],
+      "ministry": "HEAVY INDUSTRIES",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU232_Fe1Ypo.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU232_Fe1Ypo.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 233,
+      "type": "UNSTARRED",
+      "subject": "Scheme for Automobile and Auto Components Industries",
+      "members": [
+        "Shri B K Parthasarathi"
+      ],
+      "ministry": "HEAVY INDUSTRIES",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU233_m8Xwh0.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU233_m8Xwh0.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 234,
+      "type": "UNSTARRED",
+      "subject": "Port Development Projects",
+      "members": [
+        "Dr. Hemant Vishnu Savara"
+      ],
+      "ministry": "FISHERIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU234_LdVwUi.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU234_LdVwUi.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 235,
+      "type": "UNSTARRED",
+      "subject": "Central Industrial Corridor Incentives",
+      "members": [
+        "Shri Robert Bruce C"
+      ],
+      "ministry": "COMMERCE AND INDUSTRY",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU235_NnCy0Z.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU235_NnCy0Z.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 236,
+      "type": "UNSTARRED",
+      "subject": "AwaasSoft under PMAY-G",
+      "members": [
+        "Shri Asaduddin Owaisi"
+      ],
+      "ministry": "RURAL DEVELOPMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU236_sWwRJO.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU236_sWwRJO.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 237,
+      "type": "UNSTARRED",
+      "subject": "National Mobile Monitoring System",
+      "members": [
+        "Shri Saptagiri Sankar Ulaka"
+      ],
+      "ministry": "RURAL DEVELOPMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU237_sGRCbB.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU237_sGRCbB.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 238,
+      "type": "UNSTARRED",
+      "subject": "Atal Vayo Abhyudaya Yojana",
+      "members": [
+        "Shri Babu Singh Kushwaha",
+        "Ms. Bansuri Swaraj",
+        "Shri Jagdambika Pal",
+        "Shri Ramesh Awasthi",
+        "Shri Shrirang Appa Chandu Barne",
+        "Shri Dineshbhai Makwana",
+        "Smt. Bharti Pardhi"
+      ],
+      "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU238_R6wbhI.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU238_R6wbhI.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 239,
+      "type": "UNSTARRED",
+      "subject": "Non-Sanctioning of Houses under PMAY-G in Ladakh",
+      "members": [
+        "Shri Mohmad Haneefa"
+      ],
+      "ministry": "RURAL DEVELOPMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU239_bVVZsj.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU239_bVVZsj.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 240,
+      "type": "UNSTARRED",
+      "subject": "Mera Yuva Bharat Platforms",
+      "members": [
+        "Dr. Shrikant Eknath Shinde",
+        "Shri Ravindra Dattaram Waikar",
+        "Shri Vishaldada Prakashbapu Patil",
+        "Shri Naresh Ganpat Mhaske"
+      ],
+      "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU240_3uNy6h.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU240_3uNy6h.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 241,
+      "type": "UNSTARRED",
+      "subject": "Promotion of Electric Passenger Cars",
+      "members": [
+        "Shri Ramvir Singh Bidhuri"
+      ],
+      "ministry": "HEAVY INDUSTRIES",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU241_bZpGSC.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU241_bZpGSC.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 242,
+      "type": "UNSTARRED",
+      "subject": "Digital Panchayat Initiative",
+      "members": [
+        "Shri Tharaniventhan M S"
+      ],
+      "ministry": "PANCHAYATI RAJ",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU242_D98zZT.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU242_D98zZT.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 243,
+      "type": "UNSTARRED",
+      "subject": "Multi-State Co-operative Societies (Auditor's Report) Order, 2026",
+      "members": [
+        "Shri Ashok Kumar Rawat",
+        "Shri Bidyut Baran Mahato",
+        "Dr. Prashant Yadaorao Padole",
+        "Dr. K Sudhakar",
+        "Shri Ashish Dubey",
+        "Dr. Nishikant Dubey",
+        "Shri Dharambir Singh",
+        "Shri Yogender Chandolia",
+        "Shri Damodar Agrawal",
+        "Shri Parbhubhai Nagarbhai Vasava",
+        "Dr. Manna Lal Rawat",
+        "Shri Mahesh Kashyap",
+        "Shri Miteshbhai Rameshbhai Patel",
+        "Shri Vishnu Dayal Ram",
+        "Smt. Aparajita Sarangi",
+        "Shri Rodmal Nagar",
+        "Shri Dineshbhai Makwana"
+      ],
+      "ministry": "COOPERATION",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU243_mG5YsI.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU243_mG5YsI.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 244,
+      "type": "UNSTARRED",
+      "subject": "Sintered Rare Earth Permanent Magnets",
+      "members": [
+        "Shri Krishna Prasad Tenneti",
+        "Shri Jugal Kishore",
+        "Shri Biplab Kumar Deb",
+        "Shri Praveen Patel"
+      ],
+      "ministry": "HEAVY INDUSTRIES",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU244_YEcKuz.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU244_YEcKuz.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 245,
+      "type": "UNSTARRED",
+      "subject": "Widening Trade Deficit",
+      "members": [
+        "Dr. Mohammad Jawed"
+      ],
+      "ministry": "COMMERCE AND INDUSTRY",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU245_utLAur.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU245_utLAur.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 246,
+      "type": "UNSTARRED",
+      "subject": "Increasing Distress among Farmers",
+      "members": [
+        "Shri Kishori Lal"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU246_bGBGcD.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU246_bGBGcD.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 247,
+      "type": "UNSTARRED",
+      "subject": "Nasha Mukt Bharat Abhiyaan",
+      "members": [
+        "Dr. Hemang Joshi"
+      ],
+      "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU247_PvNtB2.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU247_PvNtB2.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 248,
+      "type": "UNSTARRED",
+      "subject": "Beneficiaries under DDU-GKY and RSETIs",
+      "members": [
+        "Dr. Shashi Tharoor"
+      ],
+      "ministry": "RURAL DEVELOPMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU248_ASWZoi.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU248_ASWZoi.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 249,
+      "type": "UNSTARRED",
+      "subject": "Establishment of Oil Palm Regional Research Centre",
+      "members": [
+        "Shri Kunduru Raghuveer"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU249_6b1iza.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU249_6b1iza.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 250,
+      "type": "UNSTARRED",
+      "subject": "Status of Himachal Textile Park",
+      "members": [
+        "Shri Anurag Singh Thakur"
+      ],
+      "ministry": "TEXTILES",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU250_5N9UCp.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU250_5N9UCp.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 251,
+      "type": "UNSTARRED",
+      "subject": "Annual Income of Farmer Households",
+      "members": [
+        "Shri Raja A"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU251_bKduPf.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU251_bKduPf.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 252,
+      "type": "UNSTARRED",
+      "subject": "High- Sea Fisheries",
+      "members": [
+        "Shri Rajesh Naranbhai Chudasama",
+        "Shri Magunta Sreenivasulu Reddy",
+        "Shri Ravindra Shukla Alias Ravi Kishan"
+      ],
+      "ministry": "FISHERIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU252_OxBp0E.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU252_OxBp0E.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 253,
+      "type": "UNSTARRED",
+      "subject": "Supply Chain of Subsidized Fertilizers",
+      "members": [
+        "Prof. Varsha Eknath Gaikwad"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU253_x5YUmI.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU253_x5YUmI.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 254,
+      "type": "UNSTARRED",
+      "subject": "Production of Oilseed Crops",
+      "members": [
+        "Shri Bharat Singh Kushwah"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU254_6KlhKH.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU254_6KlhKH.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 255,
+      "type": "UNSTARRED",
+      "subject": "Gokul Gram Project",
+      "members": [
+        "Shri Sudhakar Singh"
+      ],
+      "ministry": "FISHERIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU255_2DDRao.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU255_2DDRao.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 256,
+      "type": "UNSTARRED",
+      "subject": "India's Imports and Exports",
+      "members": [
+        "Shri K Radhakrishnan"
+      ],
+      "ministry": "COMMERCE AND INDUSTRY",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU256_pMTz15.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU256_pMTz15.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 257,
+      "type": "UNSTARRED",
+      "subject": "Digital Governance in Panchayat",
+      "members": [
+        "Smt. Poonamben Hematbhai Maadam"
+      ],
+      "ministry": "PANCHAYATI RAJ",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU257_c6EShL.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU257_c6EShL.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 258,
+      "type": "UNSTARRED",
+      "subject": "Primary Agricultural Credit Societies",
+      "members": [
+        "Shri Lalji Verma",
+        "Shri Neeraj Maurya",
+        "Shri Ajendra Singh Lodhi",
+        "Shri Harendra Singh Malik"
+      ],
+      "ministry": "COOPERATION",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU258_pqQKJg.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU258_pqQKJg.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 259,
+      "type": "UNSTARRED",
+      "subject": "Post-Matric Scholarship for Scheduled Castes",
+      "members": [
+        "Smt. Delkar Kalaben Mohanbhai",
+        "Shri Gyaneshwar Patil"
+      ],
+      "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU259_Cx8RRo.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU259_Cx8RRo.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 260,
+      "type": "UNSTARRED",
+      "subject": "Distribution of Assistive Devices in Samajik Adhikarita Shivirs",
+      "members": [
+        "Dr. Prashant Yadaorao Padole",
+        "Shri Imran Masood",
+        "Shri Mukeshkumar Chandrakaant Dalal",
+        "Dr. Sanjay Jaiswal",
+        "Shri Rahul Singh Lodhi",
+        "Shri Jaswantsinh Sumanbhai Bhabhor",
+        "Shri Miteshbhai Rameshbhai Patel",
+        "Shri Mahesh Kashyap",
+        "Shri Pradeep Kumar Singh",
+        "Shri Balabhadra Majhi",
+        "Smt. Aparajita Sarangi",
+        "Shri Chandra Prakash Joshi",
+        "Shri Sanjay Haribhau Jadhav"
+      ],
+      "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU260_45Oze6.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU260_45Oze6.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 261,
+      "type": "UNSTARRED",
+      "subject": "Sanctioned Houses under PMAY-G",
+      "members": [
+        "Shri Kali Charan Singh",
+        "Shri Manish Jaiswal",
+        "Shri Dileshwar Kamait"
+      ],
+      "ministry": "RURAL DEVELOPMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU261_gcJhhy.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU261_gcJhhy.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 262,
+      "type": "UNSTARRED",
+      "subject": "Research for Enhancing Agricultural Productivity",
+      "members": [
+        "Shri Parshottambhai Rupala"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU262_q6plcZ.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU262_q6plcZ.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 263,
+      "type": "UNSTARRED",
+      "subject": "Progress under Pradhan Mantri Matsya Sampada Yojana",
+      "members": [
+        "Shri Magunta Sreenivasulu Reddy",
+        "Shri Putta Mahesh Kumar"
+      ],
+      "ministry": "FISHERIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU263_pIs0kz.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU263_pIs0kz.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 264,
+      "type": "UNSTARRED",
+      "subject": "Funds Provided to Bharat Taxi",
+      "members": [
+        "Shri E T Mohammed Basheer"
+      ],
+      "ministry": "COOPERATION",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU264_scojke.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU264_scojke.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 265,
+      "type": "UNSTARRED",
+      "subject": "Cost of Privatisation of Electricity Distribution in  Chandigarh",
+      "members": [
+        "Shri Manish Tewari"
+      ],
+      "ministry": "HOME AFFAIRS",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU265_36GPs2.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU265_36GPs2.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 266,
+      "type": "UNSTARRED",
+      "subject": "National Cooperative Development Corporation",
+      "members": [
+        "Dr. Bhartruhari Mahtab"
+      ],
+      "ministry": "COOPERATION",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU266_BtCgX1.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU266_BtCgX1.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 267,
+      "type": "UNSTARRED",
+      "subject": "Beneficiaries and Fund Disbursement under PM-KISAN",
+      "members": [
+        "Ms Iqra Choudhary",
+        "Mrs Ruchi Vira",
+        "Shri Pushpendra Saroj",
+        "Adv Priya Saroj"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU267_qJU2bJ.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU267_qJU2bJ.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 268,
+      "type": "UNSTARRED",
+      "subject": "Crisis-Affected Farmers in Manipur",
+      "members": [
+        "Dr. Angomcha Bimol Akoijam"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU268_jIy3jf.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU268_jIy3jf.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 269,
+      "type": "UNSTARRED",
+      "subject": "Recruitment of CAPF",
+      "members": [
+        "Shri Dilip Saikia"
+      ],
+      "ministry": "HOME AFFAIRS",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU269_tOKSHX.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU269_tOKSHX.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 270,
+      "type": "UNSTARRED",
+      "subject": "Agricultural Development in Gopalganj",
+      "members": [
+        "Dr. Alok Kumar Suman"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU270_etDJ6K.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU270_etDJ6K.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 271,
+      "type": "UNSTARRED",
+      "subject": "Bharat Taxi",
+      "members": [
+        "Shri Ashok Kumar Rawat",
+        "Shri Dulu Mahato",
+        "Shri Bidyut Baran Mahato",
+        "Dr. Bhartruhari Mahtab",
+        "Shri Dhaval Laxmanbhai Patel",
+        "Shri Ashish Dubey",
+        "Shri Bhojraj Nag",
+        "Shri Shivmangal Singh Tomar",
+        "Shri Mukeshkumar Chandrakaant Dalal",
+        "Shri Pradeep Kumar Singh",
+        "Smt. Kamlesh Jangde",
+        "Shri Trivendra Singh Rawat",
+        "Shri Lumbaram Choudhary",
+        "Dr. Manna Lal Rawat",
+        "Shri Jaswantsinh Sumanbhai Bhabhor",
+        "Shri Arun Govil",
+        "Dr. Bhola Singh",
+        "Shri Manoj Tiwari",
+        "Shri Tejasvi Surya",
+        "Shri Dineshbhai Makwana",
+        "Shri Vijay Kumar Dubey"
+      ],
+      "ministry": "COOPERATION",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU271_Fvpini.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU271_Fvpini.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 272,
+      "type": "UNSTARRED",
+      "subject": "Lumpy Skin Disease",
+      "members": [
+        "Ms Kangna Ranaut"
+      ],
+      "ministry": "FISHERIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU272_Vyehal.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU272_Vyehal.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 273,
+      "type": "UNSTARRED",
+      "subject": "PM-DDKY in Raigad District",
+      "members": [
+        "Shri Tatkare Sunil Dattatrey"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU273_sPo8GB.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU273_sPo8GB.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 274,
+      "type": "UNSTARRED",
+      "subject": "Relief for Drought-Affected Farmers in Solapur",
+      "members": [
+        "Ms. Praniti Sushilkumar Shinde"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU274_1OhfBp.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU274_1OhfBp.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 275,
+      "type": "UNSTARRED",
+      "subject": "Assistance under PLI Scheme for Industries of Ghaziabad",
+      "members": [
+        "Shri Atul Garg"
+      ],
+      "ministry": "HEAVY INDUSTRIES",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU275_YHEFGo.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU275_YHEFGo.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 276,
+      "type": "UNSTARRED",
+      "subject": "Free Trade Agreements",
+      "members": [
+        "Shri Manoj Tiwari",
+        "Shri Pratap Chandra Sarangi",
+        "Shri Dhairyasheel Sambhajirao Mane",
+        "Shri Krishna Prasad Tenneti",
+        "Shri Vijay Baghel",
+        "Shri Jashubhai Bhilubhai Rathva",
+        "Shri Shankar Lalwani",
+        "Shri Sudheer Gupta",
+        "Shri Chavan Ravindra Vasantrao",
+        "Shri P P Chaudhary"
+      ],
+      "ministry": "COMMERCE AND INDUSTRY",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU276_949TBO.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU276_949TBO.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 277,
+      "type": "UNSTARRED",
+      "subject": "SHRESHTA Scheme",
+      "members": [
+        "Dr. Mallu Ravi"
+      ],
+      "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU277_vw2h8m.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU277_vw2h8m.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 278,
+      "type": "UNSTARRED",
+      "subject": "Payment to Sugarcane Farmers",
+      "members": [
+        "Shri Imran Masood"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU278_Ab1ngu.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU278_Ab1ngu.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 279,
+      "type": "UNSTARRED",
+      "subject": "Standardisation of EV Charging Connectors",
+      "members": [
+        "Shri M K Raghavan"
+      ],
+      "ministry": "HEAVY INDUSTRIES",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU279_DcTz9u.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU279_DcTz9u.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 280,
+      "type": "UNSTARRED",
+      "subject": "Functional Central Public Sector Enterprises",
+      "members": [
+        "Thiru Thanga Tamilselvan"
+      ],
+      "ministry": "HEAVY INDUSTRIES",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU280_v7gRpf.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU280_v7gRpf.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 281,
+      "type": "UNSTARRED",
+      "subject": "Persons Trained under Samarth Scheme",
+      "members": [
+        "Shri Shahu Shahaji Chhatrapati"
+      ],
+      "ministry": "TEXTILES",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU281_mTk1Xm.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU281_mTk1Xm.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 282,
+      "type": "UNSTARRED",
+      "subject": "Investment Proposals for Maharashtra",
+      "members": [
+        "Dr. Amol Ramsing Kolhe",
+        "Shri Mohite Patil Dhairyasheel Rajsinh",
+        "Smt. Supriya Sule",
+        "Shri Sanjay Dina Patil",
+        "Shri Bhaskar Murlidhar Bhagare"
+      ],
+      "ministry": "COMMERCE AND INDUSTRY",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU282_qCPPBs.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU282_qCPPBs.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 283,
+      "type": "UNSTARRED",
+      "subject": "Oilseeds Production and Import Dependence",
+      "members": [
+        "Shri Karti P Chidambaram"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU283_X5KwYN.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU283_X5KwYN.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 284,
+      "type": "UNSTARRED",
+      "subject": "PLI Scheme",
+      "members": [
+        "Shri Lumbaram Choudhary"
+      ],
+      "ministry": "TEXTILES",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU284_jnnHph.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU284_jnnHph.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 285,
+      "type": "UNSTARRED",
+      "subject": "PMGSY-III in Tamil Nadu",
+      "members": [
+        "Shri Navaskani K"
+      ],
+      "ministry": "RURAL DEVELOPMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU285_cnljvK.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU285_cnljvK.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 286,
+      "type": "UNSTARRED",
+      "subject": "Preparedness for El-Nino",
+      "members": [
+        "Shri Balwant Baswant Wankhade",
+        "Shri Anto Antony",
+        "Shri Rahul Kaswan"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU286_PzmOuw.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU286_PzmOuw.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 287,
+      "type": "UNSTARRED",
+      "subject": "ADIP Scheme",
+      "members": [
+        "Dr. Byreddy Shabari"
+      ],
+      "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU287_BuKis3.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU287_BuKis3.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 288,
+      "type": "UNSTARRED",
+      "subject": "Grievance Redressal Mechanism",
+      "members": [
+        "Shri Rajmohan Unnithan"
+      ],
+      "ministry": "RURAL DEVELOPMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU288_LJhSWU.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU288_LJhSWU.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 289,
+      "type": "UNSTARRED",
+      "subject": "Performance of PMFBY",
+      "members": [
+        "Shri Tharaniventhan M S",
+        "Dr. M K Vishnu Prasad",
+        "Dr. Kalanidhi Veeraswamy",
+        "Smt. June Maliah"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU289_EJfXHa.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU289_EJfXHa.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 290,
+      "type": "UNSTARRED",
+      "subject": "Group Accident Insurance Scheme for Fishermen",
+      "members": [
+        "Adv. Adoor Prakash"
+      ],
+      "ministry": "FISHERIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU290_vSvDhy.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU290_vSvDhy.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 291,
+      "type": "UNSTARRED",
+      "subject": "Mission Samriddh Gaon",
+      "members": [
+        "Shri Dhaval Laxmanbhai Patel",
+        "Shri Bunty Vivek Sahu",
+        "Smt. Bijuli Kalita Medhi",
+        "Shri Dhairyasheel Sambhajirao Mane",
+        "Shri Jashubhai Bhilubhai Rathva",
+        "Shri Dharambir Singh",
+        "Shri Sudheer Gupta",
+        "Shri Alok Sharma",
+        "Shri Chavan Ravindra Vasantrao",
+        "Smt. Himadri Singh",
+        "Shri Vishweshwar Hegde Kageri",
+        "Shri Miteshbhai Rameshbhai Patel",
+        "Shri Khagen Murmu",
+        "Shri Anup Sanjay Dhotre",
+        "Smt. Smita Uday Wagh"
+      ],
+      "ministry": "RURAL DEVELOPMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU291_UNcvF0.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU291_UNcvF0.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 292,
+      "type": "UNSTARRED",
+      "subject": "Women and Youth Participation in Fisheries Sector",
+      "members": [
+        "Adv. Chandra Shekhar"
+      ],
+      "ministry": "FISHERIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU292_XGXMyr.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU292_XGXMyr.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 293,
+      "type": "UNSTARRED",
+      "subject": "Impact of use of Chemical Fertilizers",
+      "members": [
+        "Shri Sanjay Haribhau Jadhav"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU293_9vpy9X.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU293_9vpy9X.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 294,
+      "type": "UNSTARRED",
+      "subject": "Urban Elderly Welfare, Social Inclusion and Dignified Ageing",
+      "members": [
+        "Dr. D M Kathir Anand"
+      ],
+      "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU294_KDOnBi.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU294_KDOnBi.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 295,
+      "type": "UNSTARRED",
+      "subject": "Construction of Amrit Sarovar",
+      "members": [
+        "Shri Lavu Sri Krishna Devarayalu",
+        "Shri Daggumalla Prasada Rao"
+      ],
+      "ministry": "RURAL DEVELOPMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU295_s0ToPF.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU295_s0ToPF.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 296,
+      "type": "UNSTARRED",
+      "subject": "Enhancement of Shrimp Productivity",
+      "members": [
+        "Shri Balashowry Vallabhaneni"
+      ],
+      "ministry": "FISHERIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU296_qyJxda.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU296_qyJxda.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 297,
+      "type": "UNSTARRED",
+      "subject": "Bharat Taxi Expansion in Karnataka",
+      "members": [
+        "Shri P C Mohan"
+      ],
+      "ministry": "COOPERATION",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU297_UnSPQN.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU297_UnSPQN.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 298,
+      "type": "UNSTARRED",
+      "subject": "Use of 3D Concrete Printing Technology under PMAY-G",
+      "members": [
+        "Shri G M Harish Balayogi"
+      ],
+      "ministry": "RURAL DEVELOPMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU298_5vmpOe.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU298_5vmpOe.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 299,
+      "type": "UNSTARRED",
+      "subject": "Fertilizer Control Order (FCO)",
+      "members": [
+        "Shri Brijmohan Agrawal"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU299_ecSmB2.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU299_ecSmB2.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 300,
+      "type": "UNSTARRED",
+      "subject": "Implementation Outcomes of Prof. M.S. Swaminathan Commission Recommendations",
+      "members": [
+        "Adv K. Francis George"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU300_abqtJF.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU300_abqtJF.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 301,
+      "type": "UNSTARRED",
+      "subject": "Fixing Accountability on Responsible Officials",
+      "members": [
+        "Shri Matheswaran V S"
+      ],
+      "ministry": "COMMERCE AND INDUSTRY",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU301_HsQPDT.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU301_HsQPDT.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 302,
+      "type": "UNSTARRED",
+      "subject": "District Export Hubs",
+      "members": [
+        "Dr. Rajeev Bharadwaj"
+      ],
+      "ministry": "COMMERCE AND INDUSTRY",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU302_ecSVzJ.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU302_ecSVzJ.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 303,
+      "type": "UNSTARRED",
+      "subject": "Export Promotion Mission",
+      "members": [
+        "Smt. Aparajita Sarangi",
+        "Shri Chandra Prakash Joshi",
+        "Dr. Bhartruhari Mahtab",
+        "Dr. K Sudhakar",
+        "Ms. Bansuri Swaraj",
+        "Shri Damodar Agrawal",
+        "Shri Parbhubhai Nagarbhai Vasava",
+        "Shri Miteshbhai Rameshbhai Patel",
+        "Smt. Shobhanaben Mahendrasinh Baraiya",
+        "Shri Arun Govil"
+      ],
+      "ministry": "COMMERCE AND INDUSTRY",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU303_Z0K5De.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU303_Z0K5De.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 304,
+      "type": "UNSTARRED",
+      "subject": "Export Policy and Domestic Availability of Raw Human Hair",
+      "members": [
+        "Shri Lavu Sri Krishna Devarayalu",
+        "Shri Putta Mahesh Kumar"
+      ],
+      "ministry": "COMMERCE AND INDUSTRY",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU304_navZDm.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU304_navZDm.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 305,
+      "type": "UNSTARRED",
+      "subject": "Capacity Building Programmes",
+      "members": [
+        "Shri Satpal Brahamchari",
+        "Shri Jai Parkash"
+      ],
+      "ministry": "PANCHAYATI RAJ",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU305_p9uAGt.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU305_p9uAGt.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 306,
+      "type": "UNSTARRED",
+      "subject": "Prevention of Stubble Burning through Promotion of Machinery",
+      "members": [
+        "Smt. Roopkumari Choudhary"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU306_BXVXB8.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU306_BXVXB8.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 307,
+      "type": "UNSTARRED",
+      "subject": "Implementation of the National Livestock Mission",
+      "members": [
+        "Smt. Bharti Pardhi",
+        "Smt. Smita Uday Wagh",
+        "Shri Shrirang Appa Chandu Barne"
+      ],
+      "ministry": "FISHERIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU307_JeG2J3.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU307_JeG2J3.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 308,
+      "type": "UNSTARRED",
+      "subject": "Grievance Redressal under PMFBY",
+      "members": [
+        "Shri P V Midhun Reddy"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU308_Aj8x2x.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU308_Aj8x2x.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 309,
+      "type": "UNSTARRED",
+      "subject": "Mumbai Terrorist Attack",
+      "members": [
+        "Shri Anil Yeshwant Desai"
+      ],
+      "ministry": "HOME AFFAIRS",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU309_ugEtA9.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU309_ugEtA9.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 310,
+      "type": "UNSTARRED",
+      "subject": "Impact of Deficient Rainfall",
+      "members": [
+        "Shri Dr. S Jagathratchakan"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU310_K1iRu1.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU310_K1iRu1.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 311,
+      "type": "UNSTARRED",
+      "subject": "Post Harvest Management under Pradhan Mantri Matsya Sampada Yojana",
+      "members": [
+        "Shri Rao Rajendra Singh"
+      ],
+      "ministry": "FISHERIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU311_Ftaehk.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU311_Ftaehk.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 312,
+      "type": "UNSTARRED",
+      "subject": "Welfare Scheme for Small Tea Growers",
+      "members": [
+        "Shri Kamakhya Prasad Tasa"
+      ],
+      "ministry": "COMMERCE AND INDUSTRY",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU312_bZs5NK.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU312_bZs5NK.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 313,
+      "type": "UNSTARRED",
+      "subject": "Community-based De-addiction Services",
+      "members": [
+        "Shri Ganesh Singh"
+      ],
+      "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU313_eMRFL7.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU313_eMRFL7.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 314,
+      "type": "UNSTARRED",
+      "subject": "Pradhan Mantri Kisan Samman Nidhi Yojana",
+      "members": [
+        "Dr. Kalyan Vaijinathrao Kale"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU314_QHEitS.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU314_QHEitS.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 315,
+      "type": "UNSTARRED",
+      "subject": "PM-Kisan Ineligible Beneficiaries",
+      "members": [
+        "Shri Kalyan Banerjee"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU315_BH1wfG.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU315_BH1wfG.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 316,
+      "type": "UNSTARRED",
+      "subject": "Cases under NDPS Act",
+      "members": [
+        "Dr. T Sumathy Alias Thamizhachi Thangapandian"
+      ],
+      "ministry": "HOME AFFAIRS",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU316_u0q0ql.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU316_u0q0ql.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 317,
+      "type": "UNSTARRED",
+      "subject": "Agricultural Distress and Crop Diversification in Punjab",
+      "members": [
+        "Shri Charanjit Singh Channi"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU317_gPlyzg.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU317_gPlyzg.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 318,
+      "type": "UNSTARRED",
+      "subject": "Production of Black Rice",
+      "members": [
+        "Shri Virendra Singh"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU318_hMH5Aj.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU318_hMH5Aj.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 319,
+      "type": "UNSTARRED",
+      "subject": "Law and order and crime in Tamil Nadu",
+      "members": [
+        "Thiru Arun Nehru"
+      ],
+      "ministry": "HOME AFFAIRS",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU319_Rit45p.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU319_Rit45p.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 320,
+      "type": "UNSTARRED",
+      "subject": "Employment Guarantee in Drought-Prone Areas of Beed",
+      "members": [
+        "Shri Bajrang Manohar Sonwane"
+      ],
+      "ministry": "RURAL DEVELOPMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU320_vjMcI1.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU320_vjMcI1.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 321,
+      "type": "UNSTARRED",
+      "subject": "Export Target of One Trillion Dollars",
+      "members": [
+        "Dr. Kirsan Namdeo"
+      ],
+      "ministry": "COMMERCE AND INDUSTRY",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU321_QYQ1qG.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU321_QYQ1qG.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 322,
+      "type": "UNSTARRED",
+      "subject": "Red Rot Disease in Sugarcane",
+      "members": [
+        "Shri Dhairyasheel Sambhajirao Mane",
+        "Shri Chavan Ravindra Vasantrao"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU322_u1I1Fh.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU322_u1I1Fh.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 323,
+      "type": "UNSTARRED",
+      "subject": "Status of Institutes under National Council for Cooperative Training",
+      "members": [
+        "Shri G Lakshminarayana",
+        "Shri Tangella Uday Srinivas"
+      ],
+      "ministry": "COOPERATION",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU323_vAVEh6.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU323_vAVEh6.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 324,
+      "type": "UNSTARRED",
+      "subject": "Hyderabad-Warangal Industrial Corridor",
+      "members": [
+        "Shri Balram Naik Porika"
+      ],
+      "ministry": "COMMERCE AND INDUSTRY",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU324_JcBu3C.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU324_JcBu3C.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 325,
+      "type": "UNSTARRED",
+      "subject": "e-Marg Portal",
+      "members": [
+        "Shri Neeraj Maurya",
+        "Shri Ajendra Singh Lodhi",
+        "Shri Harendra Singh Malik"
+      ],
+      "ministry": "RURAL DEVELOPMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU325_JwADYi.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU325_JwADYi.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 326,
+      "type": "UNSTARRED",
+      "subject": "Promotion of Maize Cultivation in Uttar Dinajpur",
+      "members": [
+        "Shri Kartick Chandra Paul"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU326_UjXgxL.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU326_UjXgxL.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 327,
+      "type": "UNSTARRED",
+      "subject": "Environmental Violation by SAIL",
+      "members": [
+        "Shri Radhakrishna"
+      ],
+      "ministry": "STEEL",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU327_anPaIE.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU327_anPaIE.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 328,
+      "type": "UNSTARRED",
+      "subject": "Modernisation and Expansion of Gajulamandyam Sugar Factory",
+      "members": [
+        "Shri Maddila Gurumoorthy"
+      ],
+      "ministry": "COOPERATION",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU328_086BNG.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU328_086BNG.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 329,
+      "type": "UNSTARRED",
+      "subject": "Welfare Schemes for Fishermen",
+      "members": [
+        "Dr. M P Abdussamad Samadani"
+      ],
+      "ministry": "FISHERIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU329_bO8vfc.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU329_bO8vfc.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 330,
+      "type": "UNSTARRED",
+      "subject": "Development of Horticulture",
+      "members": [
+        "Smt. Delkar Kalaben Mohanbhai",
+        "Shri Gyaneshwar Patil"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU330_CUM8Fm.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU330_CUM8Fm.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 331,
+      "type": "UNSTARRED",
+      "subject": "Beneficiary Identification Guidelines under PMAY-G",
+      "members": [
+        "Shri Pradeep Purohit"
+      ],
+      "ministry": "RURAL DEVELOPMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU331_URWwNb.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU331_URWwNb.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 332,
+      "type": "UNSTARRED",
+      "subject": "Pending dues under MGNREGS in Rajasthan",
+      "members": [
+        "Shri Kuldeep Indora"
+      ],
+      "ministry": "RURAL DEVELOPMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU332_6TyaAX.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU332_6TyaAX.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 333,
+      "type": "UNSTARRED",
+      "subject": "Industrial Park in Dharmapuri",
+      "members": [
+        "Shri Mani A"
+      ],
+      "ministry": "COMMERCE AND INDUSTRY",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU333_ixXsLP.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU333_ixXsLP.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 334,
+      "type": "UNSTARRED",
+      "subject": "Implementing of Mission Antyodaya",
+      "members": [
+        "Dr. Ganapathy Rajkumar P"
+      ],
+      "ministry": "RURAL DEVELOPMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU334_yy0qWB.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU334_yy0qWB.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 335,
+      "type": "UNSTARRED",
+      "subject": "Requirement of Bank Guarantee",
+      "members": [
+        "Thiru Dayanidhi Maran"
+      ],
+      "ministry": "HEAVY INDUSTRIES",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU335_aaeHH9.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU335_aaeHH9.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 336,
+      "type": "UNSTARRED",
+      "subject": "Scheme for Enhancement of Construction and Infrastructure Equipment (CIE)",
+      "members": [
+        "Shri Appalanaidu Kalisetti"
+      ],
+      "ministry": "HEAVY INDUSTRIES",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU336_dxbjOZ.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU336_dxbjOZ.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 337,
+      "type": "UNSTARRED",
+      "subject": "Enforcement of Freeship Cards",
+      "members": [
+        "Shri Manoj Kumar"
+      ],
+      "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU337_HOVTym.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU337_HOVTym.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 338,
+      "type": "UNSTARRED",
+      "subject": "Industrial Park under BHAVYA",
+      "members": [
+        "Shri Vishnu Datt Sharma"
+      ],
+      "ministry": "COMMERCE AND INDUSTRY",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU338_qS6zfy.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU338_qS6zfy.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 339,
+      "type": "UNSTARRED",
+      "subject": "Financial Assistance for Protected Cultivation",
+      "members": [
+        "Shri Rajkumar Roat",
+        "Shri Hanuman Beniwal"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU339_71nbQy.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU339_71nbQy.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 340,
+      "type": "UNSTARRED",
+      "subject": "Milk Chilling Centres",
+      "members": [
+        "Shri Rajeev Rai"
+      ],
+      "ministry": "FISHERIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU340_71VSDx.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU340_71VSDx.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 341,
+      "type": "UNSTARRED",
+      "subject": "Investment in Shirdi",
+      "members": [
+        "Shri Bhausaheb Rajaram Wakchaure"
+      ],
+      "ministry": "COMMERCE AND INDUSTRY",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU341_ZySA7N.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU341_ZySA7N.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 342,
+      "type": "UNSTARRED",
+      "subject": "Insurance Compensation to Banana and Paddy Crops",
+      "members": [
+        "Dr. Anand Kumar"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU342_yRaEL0.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU342_yRaEL0.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 343,
+      "type": "UNSTARRED",
+      "subject": "Strengthening of Gram Panchayats",
+      "members": [
+        "Shri Selvaganapathi T.M."
+      ],
+      "ministry": "PANCHAYATI RAJ",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU343_zsRMhq.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU343_zsRMhq.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 344,
+      "type": "UNSTARRED",
+      "subject": "RELIEF Scheme for Exporters",
+      "members": [
+        "Shri Bibhu Prasad Tarai",
+        "Shri Parbhubhai Nagarbhai Vasava"
+      ],
+      "ministry": "COMMERCE AND INDUSTRY",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU344_YDtt49.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU344_YDtt49.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 345,
+      "type": "UNSTARRED",
+      "subject": "Operational Status of Bharat Taxi",
+      "members": [
+        "Shri Jai Prakash"
+      ],
+      "ministry": "COOPERATION",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU345_9AcWh9.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU345_9AcWh9.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 346,
+      "type": "UNSTARRED",
+      "subject": "Impact of EL NINO on Agriculture",
+      "members": [
+        "Shri K C Venugopal",
+        "Adv Dean Kuriakose"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU346_EKD6tJ.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU346_EKD6tJ.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 347,
+      "type": "UNSTARRED",
+      "subject": "Investments in PM Mitra Parks",
+      "members": [
+        "Shri Nalin Soren",
+        "Shri Bhojraj Nag",
+        "Shri Dineshbhai Makwana",
+        "Smt. Anita Nagarsingh Chouhan"
+      ],
+      "ministry": "TEXTILES",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU347_AsPXCq.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU347_AsPXCq.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 348,
+      "type": "UNSTARRED",
+      "subject": "Non-conduct of Panchayati Raj elections in the Union Territory",
+      "members": [
+        "Shri Muhammed Hamdullah Sayeed"
+      ],
+      "ministry": "PANCHAYATI RAJ",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU348_rGv3b3.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU348_rGv3b3.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 349,
+      "type": "UNSTARRED",
+      "subject": "Venture Capital Fund for SCs",
+      "members": [
+        "Shri Kesineni Sivanath"
+      ],
+      "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU349_S6xRz2.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU349_S6xRz2.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 350,
+      "type": "UNSTARRED",
+      "subject": "Bank Credit to SHGs",
+      "members": [
+        "Shri Shashank Mani"
+      ],
+      "ministry": "RURAL DEVELOPMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU350_cyVPky.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU350_cyVPky.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 351,
+      "type": "UNSTARRED",
+      "subject": "Development and Restoration of Agricultural Lands",
+      "members": [
+        "Shri Manickam Tagore B"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU351_0yvq4e.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU351_0yvq4e.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 352,
+      "type": "UNSTARRED",
+      "subject": "Storage Facilities for Agricultural Produce",
+      "members": [
+        "Shri Ram Shiromani Verma"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU352_3Ow8zn.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU352_3Ow8zn.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 353,
+      "type": "UNSTARRED",
+      "subject": "Transfer of Land from Bhilai Steel Plant",
+      "members": [
+        "Shri Vijay Baghel"
+      ],
+      "ministry": "STEEL",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU353_T7AD42.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU353_T7AD42.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 354,
+      "type": "UNSTARRED",
+      "subject": "Elector’s Photo Identity Card",
+      "members": [
+        "Shri Gaurav Gogoi"
+      ],
+      "ministry": "PANCHAYATI RAJ",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU354_6Mb3ZN.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU354_6Mb3ZN.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 355,
+      "type": "UNSTARRED",
+      "subject": "Delay in Wage Payments under MGNREGS",
+      "members": [
+        "Shri Manish Jaiswal"
+      ],
+      "ministry": "RURAL DEVELOPMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU355_Z0Em9z.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU355_Z0Em9z.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 356,
+      "type": "UNSTARRED",
+      "subject": "Farmers Insured under PMFBY in Haryana",
+      "members": [
+        "Shri Satpal Brahamchari"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU356_fvsm0y.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU356_fvsm0y.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 357,
+      "type": "UNSTARRED",
+      "subject": "Reforms in Dairy Sector",
+      "members": [
+        "Prof. Sougata Ray",
+        "Shri Kishori Lal"
+      ],
+      "ministry": "FISHERIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU357_Umh8Jz.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU357_Umh8Jz.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 358,
+      "type": "UNSTARRED",
+      "subject": "Honey Production",
+      "members": [
+        "Smt. Priyanka Gandhi Vadra"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU358_e9EAbN.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU358_e9EAbN.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 359,
+      "type": "UNSTARRED",
+      "subject": "Progress of Digital Agriculture Mission",
+      "members": [
+        "Shri Selvam G",
+        "Shri C N Annadurai",
+        "Dr. Rani Srikumar"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU359_umm6JB.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU359_umm6JB.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 360,
+      "type": "UNSTARRED",
+      "subject": "Declining Agricultural Profitability in Keralam",
+      "members": [
+        "Shri N K Premachandran"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU360_C0dSP7.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU360_C0dSP7.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 361,
+      "type": "UNSTARRED",
+      "subject": "Nutritional Quality of Staple Food Grains and Crop-Breeding Programmes",
+      "members": [
+        "Shri Sribharat Mathukumilli"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU361_cLMWSJ.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU361_cLMWSJ.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 362,
+      "type": "UNSTARRED",
+      "subject": "Open Network for Digital Commerce",
+      "members": [
+        "Shri Dushyant Singh"
+      ],
+      "ministry": "COMMERCE AND INDUSTRY",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU362_2c77Do.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU362_2c77Do.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 363,
+      "type": "UNSTARRED",
+      "subject": "Assistance to Dairy Farmers",
+      "members": [
+        "Shri Arvind Ganpat Sawant"
+      ],
+      "ministry": "FISHERIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU363_B7Vurc.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU363_B7Vurc.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 364,
+      "type": "UNSTARRED",
+      "subject": "Police Network",
+      "members": [
+        "Shri Janardan Singh Sigriwal"
+      ],
+      "ministry": "HOME AFFAIRS",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU364_8DV0Xc.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU364_8DV0Xc.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 365,
+      "type": "UNSTARRED",
+      "subject": "Farmer Welfare Measures in Odisha",
+      "members": [
+        "Smt. Malvika Devi"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU365_mmmofe.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU365_mmmofe.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 366,
+      "type": "UNSTARRED",
+      "subject": "New Criminal Laws",
+      "members": [
+        "Dr. Bhola Singh"
+      ],
+      "ministry": "HOME AFFAIRS",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU366_gNGcVd.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU366_gNGcVd.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 367,
+      "type": "UNSTARRED",
+      "subject": "Revision in Technical Standards of Roads",
+      "members": [
+        "Ms Iqra Choudhary"
+      ],
+      "ministry": "RURAL DEVELOPMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU367_YBZhSJ.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU367_YBZhSJ.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 368,
+      "type": "UNSTARRED",
+      "subject": "Implementation of Rashtriya Gokul Mission",
+      "members": [
+        "Shri Malaiyarasan D"
+      ],
+      "ministry": "FISHERIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU368_aqaF5Y.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU368_aqaF5Y.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 369,
+      "type": "UNSTARRED",
+      "subject": "Beneficiaries under NSAP",
+      "members": [
+        "Shri B Y Raghavendra"
+      ],
+      "ministry": "RURAL DEVELOPMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU369_p05593.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU369_p05593.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 370,
+      "type": "UNSTARRED",
+      "subject": "Healthcare Infrastructure in Rural Areas",
+      "members": [
+        "Shri Anup Sanjay Dhotre"
+      ],
+      "ministry": "FISHERIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU370_q99wLX.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU370_q99wLX.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 371,
+      "type": "UNSTARRED",
+      "subject": "Digital Transformation & ERP Implementation",
+      "members": [
+        "Shri Dileshwar Kamait"
+      ],
+      "ministry": "COOPERATION",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU371_wHp2Zq.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU371_wHp2Zq.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 372,
+      "type": "UNSTARRED",
+      "subject": "Coffee Development Project",
+      "members": [
+        "Shri Baijayant Panda"
+      ],
+      "ministry": "COMMERCE AND INDUSTRY",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU372_IWFd9I.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU372_IWFd9I.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 373,
+      "type": "UNSTARRED",
+      "subject": "Development of Panchayati Raj Institutions",
+      "members": [
+        "Shri Adhikari Soumendu"
+      ],
+      "ministry": "PANCHAYATI RAJ",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU373_khYSog.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU373_khYSog.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 374,
+      "type": "UNSTARRED",
+      "subject": "Promoting Export of Millets",
+      "members": [
+        "Shri Darshan Singh Choudhary"
+      ],
+      "ministry": "COMMERCE AND INDUSTRY",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU374_PW5OpJ.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU374_PW5OpJ.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 375,
+      "type": "UNSTARRED",
+      "subject": "Financial Assistance to Cooperative Societies",
+      "members": [
+        "Dr. Sambit Patra"
+      ],
+      "ministry": "COOPERATION",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU375_7quUZG.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU375_7quUZG.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 376,
+      "type": "UNSTARRED",
+      "subject": "Unique Digital Identity Cards",
+      "members": [
+        "Shri V K Sreekandan"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU376_0IrPti.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU376_0IrPti.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 377,
+      "type": "UNSTARRED",
+      "subject": "Impact of Crop Diversification on Farm Income",
+      "members": [
+        "Shri Naveen Jindal"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU377_LqFBVQ.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU377_LqFBVQ.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 378,
+      "type": "UNSTARRED",
+      "subject": "National Dairy Development Board",
+      "members": [
+        "Smt. Manju Sharma"
+      ],
+      "ministry": "FISHERIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU378_D0oyng.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU378_D0oyng.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 379,
+      "type": "UNSTARRED",
+      "subject": "CRPF and BSF Group Centres in Haryana",
+      "members": [
+        "Shri Deepender Singh Hooda"
+      ],
+      "ministry": "HOME AFFAIRS",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU379_4WfZ7X.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU379_4WfZ7X.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 380,
+      "type": "UNSTARRED",
+      "subject": "Crop Insurance for Crops damaged by Stray Cattle",
+      "members": [
+        "Dr. Rajesh Mishra"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU380_bGlUHp.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU380_bGlUHp.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 381,
+      "type": "UNSTARRED",
+      "subject": "Status of Draft Accessibility Standards for the Products Sector",
+      "members": [
+        "Shri Chamala Kiran Kumar Reddy"
+      ],
+      "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU381_8NXwoe.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU381_8NXwoe.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 382,
+      "type": "UNSTARRED",
+      "subject": "Shortage of Urea for Farmers in West Champaran and East Champaran",
+      "members": [
+        "Shri Sunil Kumar"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU382_AvROpn.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU382_AvROpn.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 383,
+      "type": "UNSTARRED",
+      "subject": "Pending Geographical Indication Applications from West Bengal",
+      "members": [
+        "Shri Jagannath Sarkar"
+      ],
+      "ministry": "COMMERCE AND INDUSTRY",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU383_kxX1uW.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU383_kxX1uW.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 384,
+      "type": "UNSTARRED",
+      "subject": "Impact of Fake Organisations on the Multi-State Cooperative Sector",
+      "members": [
+        "Adv Dean Kuriakose"
+      ],
+      "ministry": "COOPERATION",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU384_e7Cj6V.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU384_e7Cj6V.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 385,
+      "type": "UNSTARRED",
+      "subject": "Road Selection Criteria",
+      "members": [
+        "Shri Kodikunnil Suresh"
+      ],
+      "ministry": "RURAL DEVELOPMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU385_BTb20k.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU385_BTb20k.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 386,
+      "type": "UNSTARRED",
+      "subject": "Milk Sale Agreement",
+      "members": [
+        "Shri Anurag Sharma"
+      ],
+      "ministry": "FISHERIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU386_OpdMnb.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU386_OpdMnb.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 387,
+      "type": "UNSTARRED",
+      "subject": "Startup India Fund of Funds 2.0",
+      "members": [
+        "Shri Tejasvi Surya"
+      ],
+      "ministry": "COMMERCE AND INDUSTRY",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU387_r9BjjE.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU387_r9BjjE.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 388,
+      "type": "UNSTARRED",
+      "subject": "Compensation Assessment Criteria for Crop Insurance",
+      "members": [
+        "Shri Omprakash Bhupalsinh Alias Pavan Rajenimbalkar"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU388_IAY9cq.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU388_IAY9cq.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 389,
+      "type": "UNSTARRED",
+      "subject": "Average Work Days under MGNREGS",
+      "members": [
+        "Shri S Venkatesan"
+      ],
+      "ministry": "RURAL DEVELOPMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU389_L0w0fh.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU389_L0w0fh.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 390,
+      "type": "UNSTARRED",
+      "subject": "Coffee, Rubber and Soymeal Export to EU",
+      "members": [
+        "Shri Anto Antony"
+      ],
+      "ministry": "COMMERCE AND INDUSTRY",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU390_yYHic2.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU390_yYHic2.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 391,
+      "type": "UNSTARRED",
+      "subject": "Identification of Ports under Gati Shakti Plan",
+      "members": [
+        "Shri Eswarasamy K"
+      ],
+      "ministry": "COMMERCE AND INDUSTRY",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU391_90NOI2.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU391_90NOI2.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 392,
+      "type": "UNSTARRED",
+      "subject": "Revision of PMGSY Guidelines for Keralam",
+      "members": [
+        "Shri K Radhakrishnan",
+        "Shri Benny Behanan"
+      ],
+      "ministry": "RURAL DEVELOPMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU392_7PMoY9.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU392_7PMoY9.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 393,
+      "type": "UNSTARRED",
+      "subject": "Commercialisation and Economic Benefits of Geographical Indication Products",
+      "members": [
+        "Shri Arvind Dharmapuri"
+      ],
+      "ministry": "COMMERCE AND INDUSTRY",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU393_Lb1FS3.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU393_Lb1FS3.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 394,
+      "type": "UNSTARRED",
+      "subject": "Assessment of National Livestock Mission",
+      "members": [
+        "Shri Prabhakar Reddy Vemireddy"
+      ],
+      "ministry": "FISHERIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU394_nzT4wI.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU394_nzT4wI.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 395,
+      "type": "UNSTARRED",
+      "subject": "Agricultural Land Converted for Industrial Purposes",
+      "members": [
+        "Mr Pathan Yusuf"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU395_6lvRGE.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU395_6lvRGE.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 396,
+      "type": "UNSTARRED",
+      "subject": "Schemes to Promote Milk Production and Dairy Business",
+      "members": [
+        "Smt. Sanjna Jatav"
+      ],
+      "ministry": "FISHERIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU396_dHRHNj.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU396_dHRHNj.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 397,
+      "type": "UNSTARRED",
+      "subject": "Footwear Production",
+      "members": [
+        "Shri Gurmeet Singh Meet Hayer"
+      ],
+      "ministry": "COMMERCE AND INDUSTRY",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU397_DtaAZt.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU397_DtaAZt.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 398,
+      "type": "UNSTARRED",
+      "subject": "Industrial Water Efficiency and Sustainable Water Use in Manufacturing",
+      "members": [
+        "Shri Ummeda Ram Beniwal"
+      ],
+      "ministry": "HEAVY INDUSTRIES",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU398_fgYRM6.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU398_fgYRM6.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 399,
+      "type": "UNSTARRED",
+      "subject": "Implementation and Fund Utilisation under the RRR Component of PMKSY",
+      "members": [
+        "Ms. S Jothimani"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU399_26neGa.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU399_26neGa.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 400,
+      "type": "UNSTARRED",
+      "subject": "HMT Machine Tools Ltd.",
+      "members": [
+        "Shri Hibi Eden"
+      ],
+      "ministry": "HEAVY INDUSTRIES",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU400_aBeJuE.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU400_aBeJuE.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 401,
+      "type": "UNSTARRED",
+      "subject": "Welfare of Scheduled Castes and Other Backward Classes",
+      "members": [
+        "Shri Ramasahayam Raghuram Reddy"
+      ],
+      "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU401_Edo7Hw.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU401_Edo7Hw.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 402,
+      "type": "UNSTARRED",
+      "subject": "Employment under MGNREGS",
+      "members": [
+        "Shri Bunty Vivek Sahu"
+      ],
+      "ministry": "RURAL DEVELOPMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU402_YKLvNh.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU402_YKLvNh.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 403,
+      "type": "UNSTARRED",
+      "subject": "Fencing at India-Bangladesh Border",
+      "members": [
+        "Ms Sayani Ghosh"
+      ],
+      "ministry": "HOME AFFAIRS",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU403_2vDFB1.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU403_2vDFB1.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 404,
+      "type": "UNSTARRED",
+      "subject": "Implementation of Welfare Programmes for Fishing Communities",
+      "members": [
+        "Shri Ve Vaithilingam"
+      ],
+      "ministry": "FISHERIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU404_GvWlQk.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU404_GvWlQk.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 405,
+      "type": "UNSTARRED",
+      "subject": "Scheme to Encourage Steel Industries",
+      "members": [
+        "Smt. Anita Nagarsingh Chouhan"
+      ],
+      "ministry": "STEEL",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU405_QOqhd8.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU405_QOqhd8.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 406,
+      "type": "UNSTARRED",
+      "subject": "Farmers Suicides",
+      "members": [
+        "Shri Shafi Parambil"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU406_1iCzLk.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU406_1iCzLk.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 407,
+      "type": "UNSTARRED",
+      "subject": "Sugarcane Price Fixation",
+      "members": [
+        "Shri Varun Chaudhry"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU407_6IbFDU.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU407_6IbFDU.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 408,
+      "type": "UNSTARRED",
+      "subject": "Pending Dues under VB-G RAMG in Rajasthan",
+      "members": [
+        "Shri Murari Lal Meena"
+      ],
+      "ministry": "RURAL DEVELOPMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU408_RIasXJ.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU408_RIasXJ.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 409,
+      "type": "UNSTARRED",
+      "subject": "Crop Losses due to Floods",
+      "members": [
+        "Md. Rakibul Hussain"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU409_SzSIzh.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU409_SzSIzh.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 410,
+      "type": "UNSTARRED",
+      "subject": "Small and Marginal Farmers",
+      "members": [
+        "Shri Narayan Tatu Rane"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU410_iKWvjb.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU410_iKWvjb.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 411,
+      "type": "UNSTARRED",
+      "subject": "Substance Abuse and Drug Addiction among Youth and Students",
+      "members": [
+        "Shri Shyamkumar Daulat Barve"
+      ],
+      "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU411_tUx3ZG.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU411_tUx3ZG.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 412,
+      "type": "UNSTARRED",
+      "subject": "Implementation of Startup Funding Schemes",
+      "members": [
+        "Shri Tangella Uday Srinivas"
+      ],
+      "ministry": "COMMERCE AND INDUSTRY",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU412_XhIjNn.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU412_XhIjNn.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 413,
+      "type": "UNSTARRED",
+      "subject": "Regular Meetings of DISHA",
+      "members": [
+        "Shri K E Prakash"
+      ],
+      "ministry": "RURAL DEVELOPMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU413_5TDeZc.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU413_5TDeZc.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 414,
+      "type": "UNSTARRED",
+      "subject": "Panchayat Bhawan",
+      "members": [
+        "Smt. Kamlesh Jangde"
+      ],
+      "ministry": "PANCHAYATI RAJ",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU414_HZOtXM.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU414_HZOtXM.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 415,
+      "type": "UNSTARRED",
+      "subject": "Unified Digital Portal for RCS Offices",
+      "members": [
+        "Shri Ashok Kumar Yadav"
+      ],
+      "ministry": "COOPERATION",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU415_QMC1EQ.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU415_QMC1EQ.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 416,
+      "type": "UNSTARRED",
+      "subject": "Agricultural Loss due to Inaccessible Farmlands",
+      "members": [
+        "Shri Suresh Kumar Shetkar"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU416_ila2cR.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU416_ila2cR.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 417,
+      "type": "UNSTARRED",
+      "subject": "Industrial Development of Bihar",
+      "members": [
+        "Shri Kaushalendra Kumar",
+        "Shri Giridhari Yadav",
+        "Shri Ramprit Mandal",
+        "Shri Dinesh Chandra Yadav"
+      ],
+      "ministry": "COMMERCE AND INDUSTRY",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU417_O3u3QP.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU417_O3u3QP.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 418,
+      "type": "UNSTARRED",
+      "subject": "Agriculture and Farmers' Welfare Schemes in Odisha",
+      "members": [
+        "Shri Sukanta Kumar Panigrahi"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU418_RUHtb1.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU418_RUHtb1.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 419,
+      "type": "UNSTARRED",
+      "subject": "Powers of Public Representatives to Review Centrally Sponsored Schemes",
+      "members": [
+        "Shri Shreyas M Patel"
+      ],
+      "ministry": "RURAL DEVELOPMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU419_GBb8Ji.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU419_GBb8Ji.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 420,
+      "type": "UNSTARRED",
+      "subject": "Procurement of Mustard under PM-AASHA",
+      "members": [
+        "Shri Harish Chandra Meena"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU420_G8tMCV.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU420_G8tMCV.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 421,
+      "type": "UNSTARRED",
+      "subject": "Discrimination of  SC/ST Students in Higher Educational Institutions",
+      "members": [
+        "Shri Pushpendra Saroj"
+      ],
+      "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU421_xhfsol.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU421_xhfsol.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 422,
+      "type": "UNSTARRED",
+      "subject": "Boosting Export and Logistics Competitiveness",
+      "members": [
+        "Shri Ravindra Dattaram Waikar",
+        "Shri Naresh Ganpat Mhaske",
+        "Dr. Shrikant Eknath Shinde"
+      ],
+      "ministry": "COMMERCE AND INDUSTRY",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU422_juLRJi.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU422_juLRJi.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 423,
+      "type": "UNSTARRED",
+      "subject": "Implementation of PM-DDKY",
+      "members": [
+        "Shri Govind Makthappa Karjol"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU423_nGzLND.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU423_nGzLND.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 424,
+      "type": "UNSTARRED",
+      "subject": "Legal Guarantee For MSP on Agricultural Products",
+      "members": [
+        "Shri Anand Bhadauria"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU424_07IFLj.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU424_07IFLj.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 425,
+      "type": "UNSTARRED",
+      "subject": "Economic Development of Panchayats",
+      "members": [
+        "Dr. Thirumaavalavan Tholkappiyan"
+      ],
+      "ministry": "PANCHAYATI RAJ",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU425_pshICE.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU425_pshICE.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 426,
+      "type": "UNSTARRED",
+      "subject": "Projects under MIDH",
+      "members": [
+        "Shri Daggumalla Prasada Rao"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU426_9KwyOY.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU426_9KwyOY.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 427,
+      "type": "UNSTARRED",
+      "subject": "Closure of SAIL Schools",
+      "members": [
+        "Shri Dulu Mahato"
+      ],
+      "ministry": "STEEL",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU427_djH7Tm.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU427_djH7Tm.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 428,
+      "type": "UNSTARRED",
+      "subject": "Sale of Produce below Minimum Support Price",
+      "members": [
+        "Smt. Pratima Mondal"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU428_DBFmMc.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU428_DBFmMc.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 429,
+      "type": "UNSTARRED",
+      "subject": "Decline in Post-Matric Scholarships for SC Students",
+      "members": [
+        "Shri Sasikanth Senthil"
+      ],
+      "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU429_T5ThdJ.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU429_T5ThdJ.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 430,
+      "type": "UNSTARRED",
+      "subject": "Export Promotion Mission in Bihar",
+      "members": [
+        "Shri Gopal Jee Thakur"
+      ],
+      "ministry": "COMMERCE AND INDUSTRY",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU430_fxkxrC.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU430_fxkxrC.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 431,
+      "type": "UNSTARRED",
+      "subject": "Revival of Tussar Silk Industry",
+      "members": [
+        "Shri Ajay Kumar Mandal"
+      ],
+      "ministry": "TEXTILES",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU431_60quFl.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU431_60quFl.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 432,
+      "type": "UNSTARRED",
+      "subject": "Welfare Programmes for Dairy Farmers",
+      "members": [
+        "Shri Ramprit Mandal",
+        "Shri Kaushalendra Kumar",
+        "Shri Giridhari Yadav"
+      ],
+      "ministry": "FISHERIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU432_ONc8C3.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU432_ONc8C3.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 433,
+      "type": "UNSTARRED",
+      "subject": "Scheme for Enhancement of Competitiveness in the Indian Capital Good Sector",
+      "members": [
+        "Shri Rajiv Pratap Rudy"
+      ],
+      "ministry": "HEAVY INDUSTRIES",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU433_8DJ4hv.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU433_8DJ4hv.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 434,
+      "type": "UNSTARRED",
+      "subject": "New Risks Covered under PMFBY",
+      "members": [
+        "Shri K Gopinath"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU434_2gQYcy.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU434_2gQYcy.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 435,
+      "type": "UNSTARRED",
+      "subject": "Illegal Import of Areca Nut",
+      "members": [
+        "Shri Kota Srinivasa Poojary"
+      ],
+      "ministry": "COMMERCE AND INDUSTRY",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU435_Q2doQw.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU435_Q2doQw.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 436,
+      "type": "UNSTARRED",
+      "subject": "Fund Disbursement under PM-KISAN in Maharashtra",
+      "members": [
+        "Shri Mohite Patil Dhairyasheel Rajsinh",
+        "Smt. Supriya Sule"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU436_Ja0DaR.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU436_Ja0DaR.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 437,
+      "type": "UNSTARRED",
+      "subject": "Deep Sea Fishing Vessels",
+      "members": [
+        "Smt. Kanimozhi Rajathi Karunanidhi"
+      ],
+      "ministry": "FISHERIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU437_KYoTEd.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU437_KYoTEd.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 438,
+      "type": "UNSTARRED",
+      "subject": "Crop Damage and Agricultural Losses",
+      "members": [
+        "Shri Sudama Prasad"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU438_NW3pkA.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU438_NW3pkA.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 439,
+      "type": "UNSTARRED",
+      "subject": "Export Competitiveness Among MSMEs",
+      "members": [
+        "Dr. Kalanidhi Veeraswamy"
+      ],
+      "ministry": "COMMERCE AND INDUSTRY",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU439_ggzQPY.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU439_ggzQPY.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 440,
+      "type": "UNSTARRED",
+      "subject": "Support Schemes for Urban Agriculture and Farming",
+      "members": [
+        "Shri Sanjay Dina Patil"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU440_7r2S1o.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU440_7r2S1o.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 441,
+      "type": "UNSTARRED",
+      "subject": "Drug Testing Framework in  Private-Sector Employment",
+      "members": [
+        "Shri Konda Vishweshwar Reddy"
+      ],
+      "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU441_A6IFcr.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU441_A6IFcr.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 442,
+      "type": "UNSTARRED",
+      "subject": "Reservation Provision for SC/ST",
+      "members": [
+        "Shri Dharmendra Yadav"
+      ],
+      "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU442_IPQSVO.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU442_IPQSVO.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 443,
+      "type": "UNSTARRED",
+      "subject": "Insurance for Rearers of Sheep and Goats",
+      "members": [
+        "Shri Jugal Kishore"
+      ],
+      "ministry": "FISHERIES, ANIMAL HUSBANDRY AND DAIRYING",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU443_N0NJEo.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU443_N0NJEo.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 444,
+      "type": "UNSTARRED",
+      "subject": "PMGSY Roads in Assam",
+      "members": [
+        "Shri Joyanta Basumatary"
+      ],
+      "ministry": "RURAL DEVELOPMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU444_qsf0sS.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU444_qsf0sS.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 445,
+      "type": "UNSTARRED",
+      "subject": "Compensation for Farmers",
+      "members": [
+        "Smt. Geniben Nagaji Thakor"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU445_8snTn6.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU445_8snTn6.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 446,
+      "type": "UNSTARRED",
+      "subject": "Yield under National Mission on Edible Oils (NMEO)",
+      "members": [
+        "Shri Nalin Soren",
+        "Shri Mukesh Rajput"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU446_XdCAqZ.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU446_XdCAqZ.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 447,
+      "type": "UNSTARRED",
+      "subject": "Centrally Sponsored Irrigation Schemes",
+      "members": [
+        "Shri Abhay Kumar Sinha"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU447_ea0o51.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU447_ea0o51.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 448,
+      "type": "UNSTARRED",
+      "subject": "Cyber Fraud Mitigation Centre",
+      "members": [
+        "Shri Kaushalendra Kumar"
+      ],
+      "ministry": "HOME AFFAIRS",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU448_mxJ0U2.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU448_mxJ0U2.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 449,
+      "type": "UNSTARRED",
+      "subject": "Climate Risks and Insurance Protection for Coffee Growers",
+      "members": [
+        "Shri G Kumar Naik"
+      ],
+      "ministry": "COMMERCE AND INDUSTRY",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU449_KMGPvL.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU449_KMGPvL.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 450,
+      "type": "UNSTARRED",
+      "subject": "Access Roads to the Landlocked Agricultural Holdings",
+      "members": [
+        "Shri Vijayakumar Alias Vijay Vasanth"
+      ],
+      "ministry": "RURAL DEVELOPMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU450_pi8ujC.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU450_pi8ujC.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 451,
+      "type": "UNSTARRED",
+      "subject": "Fifteenth Finance Commission Grants",
+      "members": [
+        "Shri Madhavaneni Raghunandan Rao"
+      ],
+      "ministry": "PANCHAYATI RAJ",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU451_yDXdr3.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU451_yDXdr3.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 452,
+      "type": "UNSTARRED",
+      "subject": "Amount Refunded to Sahara and PACL Group",
+      "members": [
+        "Shri Amra Ram"
+      ],
+      "ministry": "COOPERATION",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU452_KmaGB2.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU452_KmaGB2.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 453,
+      "type": "UNSTARRED",
+      "subject": "Apple Production in Himachal Pradesh",
+      "members": [
+        "Shri Suresh Kumar Kashyap"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU453_MS3FwO.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU453_MS3FwO.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 454,
+      "type": "UNSTARRED",
+      "subject": "Enacting a Law to Ensure MSP",
+      "members": [
+        "Shri Hanuman Beniwal"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU454_cqjWoA.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU454_cqjWoA.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 455,
+      "type": "UNSTARRED",
+      "subject": "Namo Drone Didi Scheme in Karnataka",
+      "members": [
+        "Dr. K Sudhakar"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU455_UtJgOC.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU455_UtJgOC.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 456,
+      "type": "UNSTARRED",
+      "subject": "Crop Damage",
+      "members": [
+        "Dr. Amol Ramsing Kolhe"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU456_XiaSCC.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU456_XiaSCC.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 457,
+      "type": "UNSTARRED",
+      "subject": "Rastriya Vayoshri Scheme and Deendayal Disabled Rehabilitation Scheme",
+      "members": [
+        "Shri Ujjwal Raman Singh"
+      ],
+      "ministry": "SOCIAL JUSTICE AND EMPOWERMENT",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU457_YrEmzp.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU457_YrEmzp.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 458,
+      "type": "UNSTARRED",
+      "subject": "Loans for Animal Husbandry and Fisheries",
+      "members": [
+        "Shri Ajendra Singh Lodhi"
+      ],
+      "ministry": "AGRICULTURE AND FARMERS WELFARE",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU458_VtxGmp.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU458_VtxGmp.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 459,
+      "type": "UNSTARRED",
+      "subject": "Increasing Cost of Dyeing and Processing",
+      "members": [
+        "Dr. D Ravi Kumar"
+      ],
+      "ministry": "TEXTILES",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU459_zhDhyB.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU459_zhDhyB.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 460,
+      "type": "UNSTARRED",
+      "subject": "Meeting of Narco Coordination Centre",
+      "members": [
+        "Shri Vishnu Dayal Ram",
+        "Shri Damodar Agrawal",
+        "Dr. K Sudhakar",
+        "Dr. Manna Lal Rawat",
+        "Shri Kota Srinivasa Poojary",
+        "Shri Ashok Kumar Rawat",
+        "Smt. D K Aruna",
+        "Shri Mukeshkumar Chandrakaant Dalal",
+        "Shri Dharambir Singh",
+        "Shri Joyanta Basumatary"
+      ],
+      "ministry": "HOME AFFAIRS",
+      "date": "22.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU460_dMjuUg.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU460_dMjuUg.pdf?source=lsapps",
+      "supplementary": false
     }
   ],
-  "count": 250,
+  "count": 500,
   "house": "ls",
   "bucket": "ls-LS18-S9"
 }

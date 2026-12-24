@@ -4,14 +4,14 @@
   "r2_origin": null,
   "schema": 2,
   "totals": {
-    "records_with_text": 142710,
-    "shards": 2034,
+    "records_with_text": 142962,
+    "shards": 2036,
     "r2_fallback": 0,
-    "total_text_bytes": 0,
+    "total_text_bytes": 1951582,
     "missing_files": 0,
     "skipped_oversize_no_r2": 0,
     "from_existing_shards": 142710,
-    "txt_files_removed": 0
+    "txt_files_removed": 252
   },
   "shard_stride": 250,
   "shards": [
@@ -2967,13 +2967,18 @@
     },
     {
       "file": "texts-ls-LS18-S9-0000.json",
-      "count": 286,
-      "bytes": 1985937
+      "count": 306,
+      "bytes": 2201709
     },
     {
       "file": "texts-ls-LS18-S9-0001.json",
-      "count": 198,
-      "bytes": 1194357
+      "count": 237,
+      "bytes": 1452277
+    },
+    {
+      "file": "texts-ls-LS18-S9-0002.json",
+      "count": 191,
+      "bytes": 1389116
     },
     {
       "file": "texts-rs-RS194-2001-11-19-0000.json",
@@ -10184,6 +10189,11 @@
       "file": "texts-rs-RS272-2026-12-29-0000.json",
       "count": 2,
       "bytes": 142691
+    },
+    {
+      "file": "texts-rs-RS272-2026-12-30-0000.json",
+      "count": 2,
+      "bytes": 142448
     }
   ]
 }

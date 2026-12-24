@@ -1,7 +1,7 @@
 {
   "phase": "derive",
-  "generated_at": "2026-12-24T09:29:58Z",
-  "elapsed_s": 78.5,
+  "generated_at": "2026-12-24T16:58:44Z",
+  "elapsed_s": 109.7,
   "totals": {
     "ls": 248525,
     "rs": 2823
@@ -6452,10 +6452,10 @@
     "ls_records": 248525,
     "ls_with_text": 149479,
     "ls_pypdf_empty_awaiting_ocr": 5831,
-    "ls_pypdf_error_retryable": 10832,
-    "ls_download_failed_retryable": 35986,
+    "ls_pypdf_error_retryable": 10929,
+    "ls_download_failed_retryable": 36194,
     "ls_ocr_failed_permanent": 0,
-    "ls_never_attempted": 46397,
+    "ls_never_attempted": 46092,
     "rs_records": 2823,
     "rs_with_text": 2758,
     "rs_pypdf_empty_awaiting_ocr": 31,
@@ -6467,10 +6467,10 @@
     "records_with_text": 142962,
     "shards": 2036,
     "r2_fallback": 0,
-    "total_text_bytes": 1951582,
+    "total_text_bytes": 0,
     "missing_files": 0,
     "skipped_oversize_no_r2": 0,
-    "from_existing_shards": 142710,
-    "txt_files_removed": 252
+    "from_existing_shards": 142962,
+    "txt_files_removed": 0
   }
 }

@@ -987,6 +987,332 @@
       "house": "ls",
       "lok_sabha": 18,
       "session": 9,
+      "question_no": 61,
+      "type": "STARRED",
+      "subject": "Guidelines for Compensation to Farmers for Laying Transmission Lines",
+      "members": [
+        "Shri Lalji Verma"
+      ],
+      "ministry": "POWER",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS61_hVHduF.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AS61_hVHduF.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 62,
+      "type": "STARRED",
+      "subject": "Impact of Induction Cooking on Power Demand and Grid Stability",
+      "members": [
+        "Shri Eatala Rajender"
+      ],
+      "ministry": "POWER",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS62_riWrzA.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AS62_riWrzA.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 63,
+      "type": "STARRED",
+      "subject": "Pradhan Mantri Vishwakarma Yojana",
+      "members": [
+        "Shri Rajesh Naranbhai Chudasama",
+        "Shri Rahul Singh Lodhi"
+      ],
+      "ministry": "MICRO, SMALL AND MEDIUM ENTERPRISES",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS63_O5DZSs.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AS63_O5DZSs.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 64,
+      "type": "STARRED",
+      "subject": "Expansion of Regional Aviation under UDAN  Scheme",
+      "members": [
+        "Shri Godam Nagesh",
+        "Shri Shankar Lalwani"
+      ],
+      "ministry": "CIVIL AVIATION",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS64_uycfvL.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AS64_uycfvL.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 65,
+      "type": "STARRED",
+      "subject": "Protection of Riverine Communities",
+      "members": [
+        "Smt. Shambhavi",
+        "Shri Arun Bharti"
+      ],
+      "ministry": "JAL SHAKTI",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS65_4noxKT.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AS65_4noxKT.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 66,
+      "type": "STARRED",
+      "subject": "Mitigation of Urban Flooding",
+      "members": [
+        "Dr. D Ravi Kumar"
+      ],
+      "ministry": "HOUSING AND URBAN AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS66_wzFNtR.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AS66_wzFNtR.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 67,
+      "type": "STARRED",
+      "subject": "NH Projects in Kosi-Seemanchal Region",
+      "members": [
+        "Shri Rajesh Ranjan"
+      ],
+      "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS67_1De7N1.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AS67_1De7N1.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 68,
+      "type": "STARRED",
+      "subject": "Development of Air Cargo Infrastructure at Visakhapatnam Airport",
+      "members": [
+        "Dr. C M Ramesh"
+      ],
+      "ministry": "CIVIL AVIATION",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS68_8FpHOR.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AS68_8FpHOR.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 69,
+      "type": "STARRED",
+      "subject": "Dynamic Groundwater Resources Assessment",
+      "members": [
+        "Shri Magunta Sreenivasulu Reddy",
+        "Shri Chavan Ravindra Vasantrao"
+      ],
+      "ministry": "JAL SHAKTI",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS69_xY08Ab.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AS69_xY08Ab.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 70,
+      "type": "STARRED",
+      "subject": "Sewage Infrastructure Projects in Bihar",
+      "members": [
+        "Shri Gopal Jee Thakur"
+      ],
+      "ministry": "JAL SHAKTI",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS70_wZBeif.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AS70_wZBeif.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 71,
+      "type": "STARRED",
+      "subject": "Road Accidents and Rectification of Blind Spots",
+      "members": [
+        "Shri Babu Singh Kushwaha",
+        "Shri Devesh Shakya"
+      ],
+      "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS71_KFrXcg.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AS71_KFrXcg.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 72,
+      "type": "STARRED",
+      "subject": "Namami Gange Programme and Treatment of Polluted River Stretches",
+      "members": [
+        "Dr. Prashant Yadaorao Padole",
+        "Shri Arun Govil"
+      ],
+      "ministry": "JAL SHAKTI",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS72_q0DEsD.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AS72_q0DEsD.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 73,
+      "type": "STARRED",
+      "subject": "Maintenance of Quality Standards of NHs",
+      "members": [
+        "Smt. Poonamben Hematbhai Maadam"
+      ],
+      "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS73_hvLuRp.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AS73_hvLuRp.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 74,
+      "type": "STARRED",
+      "subject": "Development of Thoothukudi Airport",
+      "members": [
+        "Smt. Kanimozhi Rajathi Karunanidhi"
+      ],
+      "ministry": "CIVIL AVIATION",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS74_6dNZ33.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AS74_6dNZ33.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 75,
+      "type": "STARRED",
+      "subject": "Pandiyar-Punnampuzha River Linking Project",
+      "members": [
+        "Shri K E Prakash"
+      ],
+      "ministry": "JAL SHAKTI",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS75_PqBo9S.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AS75_PqBo9S.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 76,
+      "type": "STARRED",
+      "subject": "Development of Malda Airport",
+      "members": [
+        "Shri Isha Khan Choudhury"
+      ],
+      "ministry": "CIVIL AVIATION",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS76_VEtfo1.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AS76_VEtfo1.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 77,
+      "type": "STARRED",
+      "subject": "Expansion of Airport Infrastructure",
+      "members": [
+        "Shri Zia Ur Rehman"
+      ],
+      "ministry": "CIVIL AVIATION",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS77_0Uclpc.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AS77_0Uclpc.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 78,
+      "type": "STARRED",
+      "subject": "Operationalisation of EMRSs in Ladakh",
+      "members": [
+        "Shri Mohmad Haneefa"
+      ],
+      "ministry": "TRIBAL AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS78_tW1Ipy.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AS78_tW1Ipy.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 79,
+      "type": "STARRED",
+      "subject": "National Highway Projects in Odisha",
+      "members": [
+        "Shri Baijayant Panda"
+      ],
+      "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS79_5Lsfi4.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AS79_5Lsfi4.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 80,
+      "type": "STARRED",
+      "subject": "Regional Air Connectivity for Mumbai",
+      "members": [
+        "Prof. Varsha Eknath Gaikwad"
+      ],
+      "ministry": "CIVIL AVIATION",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AS80_BMKqyy.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AS80_BMKqyy.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
       "question_no": 1,
       "type": "UNSTARRED",
       "subject": "Status of Higher Educational Institutions in Haryana",
@@ -12482,9 +12808,3891 @@
       "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU690_9sIaFk.pdf?source=lsapps",
       "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU690_9sIaFk.pdf?source=lsapps",
       "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 691,
+      "type": "UNSTARRED",
+      "subject": "Impact of Coastal Erosion along the Konkan Region",
+      "members": [
+        "Shri Narayan Tatu Rane"
+      ],
+      "ministry": "JAL SHAKTI",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU691_zR5RbV.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU691_zR5RbV.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 692,
+      "type": "UNSTARRED",
+      "subject": "Un-electrified  Households under SAUBHAGYA",
+      "members": [
+        "Km. Sudha R"
+      ],
+      "ministry": "POWER",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU692_MlKyB9.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU692_MlKyB9.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 693,
+      "type": "UNSTARRED",
+      "subject": "Registration and Closure of MSMEs",
+      "members": [
+        "Shri Arvind Ganpat Sawant"
+      ],
+      "ministry": "MICRO, SMALL AND MEDIUM ENTERPRISES",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU693_NgmCId.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU693_NgmCId.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 694,
+      "type": "UNSTARRED",
+      "subject": "SME Growth Fund",
+      "members": [
+        "Thiru Arun Nehru"
+      ],
+      "ministry": "MICRO, SMALL AND MEDIUM ENTERPRISES",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU694_vta1zd.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU694_vta1zd.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 695,
+      "type": "UNSTARRED",
+      "subject": "Implementation and Progress of RRR Component of PMKSY",
+      "members": [
+        "Ms. S Jothimani"
+      ],
+      "ministry": "JAL SHAKTI",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU695_1GAyKI.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU695_1GAyKI.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 696,
+      "type": "UNSTARRED",
+      "subject": "Review of Urban Development Schemes and Programmes",
+      "members": [
+        "Thiru Thanga Tamilselvan"
+      ],
+      "ministry": "HOUSING AND URBAN AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU696_Mn7I5R.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU696_Mn7I5R.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 697,
+      "type": "UNSTARRED",
+      "subject": "New Food Processing Industries",
+      "members": [
+        "Smt. Manju Sharma"
+      ],
+      "ministry": "FOOD PROCESSING INDUSTRIES",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU697_jELjMN.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU697_jELjMN.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 698,
+      "type": "UNSTARRED",
+      "subject": "Frequent Power Outages and Electricity Supply Disruptions in Chennai",
+      "members": [
+        "Dr. Rani Srikumar"
+      ],
+      "ministry": "POWER",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU698_WPVAnh.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU698_WPVAnh.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 699,
+      "type": "UNSTARRED",
+      "subject": "Floods and Erosion caused by Rapti River",
+      "members": [
+        "Shri Ram Shiromani Verma"
+      ],
+      "ministry": "JAL SHAKTI",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU699_ZdewvI.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU699_ZdewvI.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 700,
+      "type": "UNSTARRED",
+      "subject": "Progress of Affordable Rental Housing Scheme under PMAY-U 2.0",
+      "members": [
+        "Shri Ashok Kumar Rawat",
+        "Smt. Bharti Pardhi",
+        "Shri Magunta Sreenivasulu Reddy",
+        "Shri Dhairyasheel Sambhajirao Mane",
+        "Shri Jashubhai Bhilubhai Rathva",
+        "Shri Chavda Vinod Lakhamshi",
+        "Shri Mukeshkumar Chandrakaant Dalal",
+        "Shri Sudheer Gupta",
+        "Shri Chavan Ravindra Vasantrao",
+        "Dr. Rajesh Mishra",
+        "Shri Kota Srinivasa Poojary",
+        "Shri Yogender Chandolia",
+        "Ms. Bansuri Swaraj",
+        "Shri Bhojraj Nag",
+        "Shri Shivmangal Singh Tomar",
+        "Shri Naba Charan Majhi",
+        "Shri Ramesh Awasthi",
+        "Shri Alok Sharma",
+        "Shri Pradeep Kumar Singh",
+        "Shri Joyanta Basumatary",
+        "Shri Shrirang Appa Chandu Barne",
+        "Shri Jugal Kishore",
+        "Shri Kripanath Mallah",
+        "Shri Vishweshwar Hegde Kageri",
+        "Smt. Mahima Kumari Mewar",
+        "Shri Trivendra Singh Rawat",
+        "Shri P P Chaudhary",
+        "Shri Khagen Murmu",
+        "Shri Anup Sanjay Dhotre",
+        "Shri Vishnu Dayal Ram",
+        "Shri Balabhadra Majhi",
+        "Shri Amar Sharadrao Kale",
+        "Shri Arun Govil",
+        "Shri Hasmukhbhai Somabhai Patel",
+        "Smt. Smita Uday Wagh",
+        "Dr. Prashant Yadaorao Padole"
+      ],
+      "ministry": "HOUSING AND URBAN AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU700_febSV2.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU700_febSV2.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 701,
+      "type": "UNSTARRED",
+      "subject": "Bharatiya Vayuyan Niyam, 2026",
+      "members": [
+        "Shri Yogender Chandolia",
+        "Shri Vishnu Dayal Ram",
+        "Smt. June Maliah",
+        "Shri Pradeep Kumar Singh",
+        "Shri Alok Sharma",
+        "Shri Amar Sharadrao Kale",
+        "Shri Manoj Tiwari",
+        "Shri Mukeshkumar Chandrakaant Dalal",
+        "Shri Ashok Kumar Rawat",
+        "Shri Joyanta Basumatary",
+        "Shri Kripanath Mallah",
+        "Shri Anil Firojiya",
+        "Shri Sanjay Haribhau Jadhav",
+        "Shri Khagen Murmu"
+      ],
+      "ministry": "CIVIL AVIATION",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU701_c391JC.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU701_c391JC.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 702,
+      "type": "UNSTARRED",
+      "subject": "Implementation of Construction and Demolition Waste Management Rules, 2025",
+      "members": [
+        "Shri Ashok Kumar Rawat",
+        "Shri Ashish Dubey",
+        "Shri Godam Nagesh",
+        "Dr. Hemant Vishnu Savara",
+        "Shri Sudheer Gupta",
+        "Shri Shankar Lalwani",
+        "Shri Praveen Patel",
+        "Shri Kripanath Mallah",
+        "Shri Vishweshwar Hegde Kageri",
+        "Shri Trivendra Singh Rawat",
+        "Ms. Bansuri Swaraj",
+        "Shri Damodar Agrawal",
+        "Shri Parbhubhai Nagarbhai Vasava",
+        "Smt. Kamaljeet Sehrawat",
+        "Shri Sanjay Haribhau Jadhav"
+      ],
+      "ministry": "HOUSING AND URBAN AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU702_ZqWnfC.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU702_ZqWnfC.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 703,
+      "type": "UNSTARRED",
+      "subject": "Functioning of Ashram Schools",
+      "members": [
+        "Shri Bhausaheb Rajaram Wakchaure"
+      ],
+      "ministry": "TRIBAL AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU703_vq2QX9.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU703_vq2QX9.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 704,
+      "type": "UNSTARRED",
+      "subject": "Transmission and Distribution Infrastructure in Odisha",
+      "members": [
+        "Smt. Malvika Devi"
+      ],
+      "ministry": "POWER",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU704_0p6SgF.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU704_0p6SgF.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 705,
+      "type": "UNSTARRED",
+      "subject": "Smart Electricity Meters installed under RDSS",
+      "members": [
+        "Dr. Bhartruhari Mahtab"
+      ],
+      "ministry": "POWER",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU705_kD04Mf.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU705_kD04Mf.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 706,
+      "type": "UNSTARRED",
+      "subject": "PNG Leakage Incident and Safety Measures",
+      "members": [
+        "Shri Benny Behanan"
+      ],
+      "ministry": "PETROLEUM AND NATURAL GAS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU706_oN2jer.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU706_oN2jer.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 707,
+      "type": "UNSTARRED",
+      "subject": "Price of Commercial LPG Cylinder",
+      "members": [
+        "Shri Rajmohan Unnithan"
+      ],
+      "ministry": "PETROLEUM AND NATURAL GAS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU707_d8wqFH.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU707_d8wqFH.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 708,
+      "type": "UNSTARRED",
+      "subject": "Expansion of Navi Mumbai Airport",
+      "members": [
+        "Dr. Shrikant Eknath Shinde",
+        "Shri Ravindra Dattaram Waikar",
+        "Shri Naresh Ganpat Mhaske"
+      ],
+      "ministry": "CIVIL AVIATION",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU708_n9zSJq.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU708_n9zSJq.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 709,
+      "type": "UNSTARRED",
+      "subject": "Cleanliness in Smart Cities",
+      "members": [
+        "Shri K C Venugopal"
+      ],
+      "ministry": "HOUSING AND URBAN AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU709_FfLI60.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU709_FfLI60.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 710,
+      "type": "UNSTARRED",
+      "subject": "Incentive Scheme for Promotion of Domestic PNG Connections",
+      "members": [
+        "Shri Khagen Murmu",
+        "Shri Captain Brijesh Chowta",
+        "Smt. Kamaljeet Sehrawat",
+        "Shri Manoj Tiwari",
+        "Shri Jashubhai Bhilubhai Rathva",
+        "Shri Chavda Vinod Lakhamshi",
+        "Shri Mukeshkumar Chandrakaant Dalal",
+        "Shri Bibhu Prasad Tarai",
+        "Shri Shankar Lalwani",
+        "Shri Anil Firojiya",
+        "Shri Praveen Patel",
+        "Shri Vijay Baghel",
+        "Shri Yogender Chandolia",
+        "Shri Hanuman Beniwal",
+        "Shri G M Harish Balayogi",
+        "Shri Vijay Kumar Dubey",
+        "Shri Dulu Mahato",
+        "Dr. Prashant Yadaorao Padole",
+        "Dr. K Sudhakar",
+        "Dr. Hemant Vishnu Savara",
+        "Shri Dileshwar Kamait",
+        "Shri Ramesh Awasthi",
+        "Shri Manish Jaiswal",
+        "Shri Avimanyu Sethi",
+        "Shri Alok Sharma",
+        "Shri Kali Charan Singh",
+        "Smt. Mahima Kumari Mewar",
+        "Dr. Manna Lal Rawat",
+        "Shri Janardan Mishra"
+      ],
+      "ministry": "PETROLEUM AND NATURAL GAS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU710_gy2Te4.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU710_gy2Te4.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 711,
+      "type": "UNSTARRED",
+      "subject": "Establishment of EMRSs in West Bengal",
+      "members": [
+        "Shri Bapi Haldar"
+      ],
+      "ministry": "TRIBAL AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU711_2WVytB.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU711_2WVytB.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 712,
+      "type": "UNSTARRED",
+      "subject": "Management of Groundwater Resources",
+      "members": [
+        "Shri Chamala Kiran Kumar Reddy"
+      ],
+      "ministry": "JAL SHAKTI",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU712_g7UzdA.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU712_g7UzdA.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 713,
+      "type": "UNSTARRED",
+      "subject": "PM e-Bus Sewa Scheme in Uttar Pradesh",
+      "members": [
+        "Shri Sanatan Pandey"
+      ],
+      "ministry": "HOUSING AND URBAN AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU713_jvIkNp.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU713_jvIkNp.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 714,
+      "type": "UNSTARRED",
+      "subject": "Empowering MSMEs through Specific Initiatives",
+      "members": [
+        "Shri Kamakhya Prasad Tasa"
+      ],
+      "ministry": "MICRO, SMALL AND MEDIUM ENTERPRISES",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU714_fwhzzC.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU714_fwhzzC.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 715,
+      "type": "UNSTARRED",
+      "subject": "Funds Sanctioned under PMFME Scheme",
+      "members": [
+        "Shri Pradeep Kumar Singh",
+        "Shri Anil Firojiya",
+        "Shri Jugal Kishore",
+        "Shri Krishna Prasad Tenneti",
+        "Smt. Mahima Kumari Mewar",
+        "Shri Rahul Singh Lodhi",
+        "Dr. Bhola Singh",
+        "Shri Nalin Soren",
+        "Smt. Bijuli Kalita Medhi",
+        "Dr. Nishikant Dubey",
+        "Shri Bhojraj Nag",
+        "Shri Mukeshkumar Chandrakaant Dalal",
+        "Shri Dileshwar Kamait",
+        "Shri Avimanyu Sethi"
+      ],
+      "ministry": "FOOD PROCESSING INDUSTRIES",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU715_kPUbbN.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU715_kPUbbN.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 716,
+      "type": "UNSTARRED",
+      "subject": "Ropeway Project in Malappuram",
+      "members": [
+        "Dr. M P Abdussamad Samadani"
+      ],
+      "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU716_rWnT4h.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU716_rWnT4h.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 717,
+      "type": "UNSTARRED",
+      "subject": "Implementation of Jal Jeevan Mission 2.0 in Thiruvananthapuram",
+      "members": [
+        "Dr. Shashi Tharoor"
+      ],
+      "ministry": "JAL SHAKTI",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU717_YHo4nH.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU717_YHo4nH.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 718,
+      "type": "UNSTARRED",
+      "subject": "Expansion of Civil Aviation Infrastructure",
+      "members": [
+        "Dr. Alok Kumar Suman"
+      ],
+      "ministry": "CIVIL AVIATION",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU718_g0KFq6.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU718_g0KFq6.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 719,
+      "type": "UNSTARRED",
+      "subject": "Arsenic Contamination in Groundwater in West Bengal",
+      "members": [
+        "Shri Adhikari Soumendu"
+      ],
+      "ministry": "JAL SHAKTI",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU719_Oi2fL7.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU719_Oi2fL7.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 720,
+      "type": "UNSTARRED",
+      "subject": "LPG Supply and Distribution in Keralam",
+      "members": [
+        "Shri Shafi Parambil"
+      ],
+      "ministry": "PETROLEUM AND NATURAL GAS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU720_iSA1gC.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU720_iSA1gC.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 721,
+      "type": "UNSTARRED",
+      "subject": "Schemes for Power Generation",
+      "members": [
+        "Shri Janardan Singh Sigriwal"
+      ],
+      "ministry": "POWER",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU721_LRPGib.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU721_LRPGib.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 722,
+      "type": "UNSTARRED",
+      "subject": "Declaration of Moradabad–Noorpur–Bijnor Road as National Highway",
+      "members": [
+        "Shri Chandan Chauhan"
+      ],
+      "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU722_TPP76J.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU722_TPP76J.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 723,
+      "type": "UNSTARRED",
+      "subject": "Credit Card Facility for Micro Enterprises",
+      "members": [
+        "Shri Anurag Sharma"
+      ],
+      "ministry": "MICRO, SMALL AND MEDIUM ENTERPRISES",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU723_qopKa8.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU723_qopKa8.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 724,
+      "type": "UNSTARRED",
+      "subject": "Construction of National Highways",
+      "members": [
+        "Shri Prabhakar Reddy Vemireddy",
+        "Shri Anand Bhadauria"
+      ],
+      "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU724_ZcaPKj.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU724_ZcaPKj.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 725,
+      "type": "UNSTARRED",
+      "subject": "PMKSY in West Bengal",
+      "members": [
+        "Dr. Jayanta Kumar Roy"
+      ],
+      "ministry": "FOOD PROCESSING INDUSTRIES",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU725_vLvl7y.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU725_vLvl7y.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 726,
+      "type": "UNSTARRED",
+      "subject": "Van Dhan Vikas Kendras",
+      "members": [
+        "Shri Bharatsinhji Shankarji Dabhi",
+        "Shri Rajesh Naranbhai Chudasama",
+        "Shri Bhojraj Nag",
+        "Shri Jashubhai Bhilubhai Rathva",
+        "Shri Parbhubhai Nagarbhai Vasava",
+        "Shri Jaswantsinh Sumanbhai Bhabhor",
+        "Shri Amarsing Tisso",
+        "Shri Avimanyu Sethi",
+        "Smt. Shobhanaben Mahendrasinh Baraiya",
+        "Shri Balabhadra Majhi"
+      ],
+      "ministry": "TRIBAL AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU726_68iGNF.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU726_68iGNF.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 727,
+      "type": "UNSTARRED",
+      "subject": "Status of Implementation of National Electricity Plan",
+      "members": [
+        "Shri Rahul Singh Lodhi",
+        "Shri Pratap Chandra Sarangi",
+        "Smt. Kamaljeet Sehrawat",
+        "Shri Dineshbhai Makwana",
+        "Shri Bidyut Baran Mahato",
+        "Shri Nalin Soren",
+        "Smt. Bijuli Kalita Medhi",
+        "Shri Shivmangal Singh Tomar",
+        "Shri Chavda Vinod Lakhamshi",
+        "Shri Bibhu Prasad Tarai",
+        "Shri Kali Charan Singh",
+        "Shri Dilip Saikia",
+        "Shri Trivendra Singh Rawat",
+        "Shri Lumbaram Choudhary"
+      ],
+      "ministry": "POWER",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU727_ouMrZP.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU727_ouMrZP.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 728,
+      "type": "UNSTARRED",
+      "subject": "Major Irrigation and Drinking Water Projects in Telangana",
+      "members": [
+        "Dr. Kadiyam Kavya"
+      ],
+      "ministry": "JAL SHAKTI",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU728_s2fQJW.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU728_s2fQJW.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 729,
+      "type": "UNSTARRED",
+      "subject": "Support to Artisans",
+      "members": [
+        "Shri Ganesh Singh"
+      ],
+      "ministry": "MICRO, SMALL AND MEDIUM ENTERPRISES",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU729_olCQpF.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU729_olCQpF.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 730,
+      "type": "UNSTARRED",
+      "subject": "Houses under PMAY-U and PMAY-U 2.0",
+      "members": [
+        "Shri Harish Chandra Meena"
+      ],
+      "ministry": "HOUSING AND URBAN AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU730_ZA2bQC.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU730_ZA2bQC.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 731,
+      "type": "UNSTARRED",
+      "subject": "Hydrocarbon Exploration in West Bengal",
+      "members": [
+        "Shri Jagannath Sarkar"
+      ],
+      "ministry": "PETROLEUM AND NATURAL GAS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU731_9F2aMW.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU731_9F2aMW.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 732,
+      "type": "UNSTARRED",
+      "subject": "Chemical Effluents and Contaminated Water in Daman Ganga and Kolak Rivers",
+      "members": [
+        "Shri Patel Umeshbhai Babubhai"
+      ],
+      "ministry": "JAL SHAKTI",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU732_GyVPcX.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU732_GyVPcX.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 733,
+      "type": "UNSTARRED",
+      "subject": "Rationalisation of Brahmarakotlu user Fee Plaza on NH-75",
+      "members": [
+        "Shri Captain Brijesh Chowta"
+      ],
+      "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU733_e6tJxg.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU733_e6tJxg.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 734,
+      "type": "UNSTARRED",
+      "subject": "Schemes for Entrepreneurship and Financial Assistance",
+      "members": [
+        "Shri Govind Makthappa Karjol"
+      ],
+      "ministry": "MICRO, SMALL AND MEDIUM ENTERPRISES",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU734_y27FXY.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU734_y27FXY.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 735,
+      "type": "UNSTARRED",
+      "subject": "Expansion of Delhi Metro Phase-IV",
+      "members": [
+        "Shri Satpal Brahamchari"
+      ],
+      "ministry": "HOUSING AND URBAN AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU735_hMv8lD.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU735_hMv8lD.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 736,
+      "type": "UNSTARRED",
+      "subject": "Status of PM SVANidhi Scheme in Maharashtra",
+      "members": [
+        "Dr. Amol Ramsing Kolhe",
+        "Shri Mohite Patil Dhairyasheel Rajsinh",
+        "Smt. Supriya Sule",
+        "Shri Sanjay Dina Patil"
+      ],
+      "ministry": "HOUSING AND URBAN AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU736_g7pXYU.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU736_g7pXYU.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 737,
+      "type": "UNSTARRED",
+      "subject": "Technology Upgradation under RAMP Programme",
+      "members": [
+        "Shri Dushyant Singh"
+      ],
+      "ministry": "MICRO, SMALL AND MEDIUM ENTERPRISES",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU737_PpbS29.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU737_PpbS29.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 738,
+      "type": "UNSTARRED",
+      "subject": "Assessment of Groundwater Levels in Punjab",
+      "members": [
+        "Smt. Harsimrat Kaur Badal"
+      ],
+      "ministry": "JAL SHAKTI",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU738_fwgKwo.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU738_fwgKwo.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 739,
+      "type": "UNSTARRED",
+      "subject": "Losses caused due to Floods and Erosion in Uttar Pradesh",
+      "members": [
+        "Shri Chandan Chauhan",
+        "Dr. Anand Kumar",
+        "Shri Rakesh Rathor"
+      ],
+      "ministry": "JAL SHAKTI",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU739_gIcj3n.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU739_gIcj3n.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 740,
+      "type": "UNSTARRED",
+      "subject": "Urban Development and Housing Initiatives in Maharashtra",
+      "members": [
+        "Shri Naresh Ganpat Mhaske",
+        "Shri Ravindra Dattaram Waikar"
+      ],
+      "ministry": "HOUSING AND URBAN AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU740_6sVGIu.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU740_6sVGIu.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 741,
+      "type": "UNSTARRED",
+      "subject": "Underground Drainage Project in Kurnool City",
+      "members": [
+        "Shri Bastipati Nagaraju"
+      ],
+      "ministry": "HOUSING AND URBAN AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU741_BAjQQl.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU741_BAjQQl.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 742,
+      "type": "UNSTARRED",
+      "subject": "PMUY Coverage and LPG Facilities",
+      "members": [
+        "Shri Imran Masood",
+        "Smt. Anita Nagarsingh Chouhan"
+      ],
+      "ministry": "PETROLEUM AND NATURAL GAS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU742_YWLIuJ.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU742_YWLIuJ.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 743,
+      "type": "UNSTARRED",
+      "subject": "MSMEs in Maharashtra",
+      "members": [
+        "Dr. Amol Ramsing Kolhe",
+        "Shri Mohite Patil Dhairyasheel Rajsinh",
+        "Smt. Supriya Sule"
+      ],
+      "ministry": "MICRO, SMALL AND MEDIUM ENTERPRISES",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU743_rjvZHH.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU743_rjvZHH.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 744,
+      "type": "UNSTARRED",
+      "subject": "Measures to Curb Road Accidents",
+      "members": [
+        "Shri Varun Chaudhry"
+      ],
+      "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU744_0EAqWy.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU744_0EAqWy.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 745,
+      "type": "UNSTARRED",
+      "subject": "City Gas Distribution Network in Chhattisgarh",
+      "members": [
+        "Shri Brijmohan Agrawal"
+      ],
+      "ministry": "PETROLEUM AND NATURAL GAS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU745_hProJw.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU745_hProJw.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 746,
+      "type": "UNSTARRED",
+      "subject": "Delhi-Dehradun Expressway",
+      "members": [
+        "Shri Atul Garg"
+      ],
+      "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU746_vBxnQ6.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU746_vBxnQ6.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 747,
+      "type": "UNSTARRED",
+      "subject": "Dam Safety Assessments and Central Assistance for Rehabilitation of Dams",
+      "members": [
+        "Shri Arvind Dharmapuri"
+      ],
+      "ministry": "JAL SHAKTI",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU747_SI4kY2.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU747_SI4kY2.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 748,
+      "type": "UNSTARRED",
+      "subject": "MLFF System on Highways",
+      "members": [
+        "Shri Mani A"
+      ],
+      "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU748_2andWV.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU748_2andWV.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 749,
+      "type": "UNSTARRED",
+      "subject": "Sewage Management under AMRUT 2.0",
+      "members": [
+        "Shri Hanuman Beniwal"
+      ],
+      "ministry": "HOUSING AND URBAN AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU749_iQCmnX.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU749_iQCmnX.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 750,
+      "type": "UNSTARRED",
+      "subject": "Fitness Testing Stations",
+      "members": [
+        "Dr. Hemang Joshi"
+      ],
+      "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU750_QfGVZc.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU750_QfGVZc.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 751,
+      "type": "UNSTARRED",
+      "subject": "PMAY in Uttar Pradesh",
+      "members": [
+        "Shri Arun Kumar Sagar"
+      ],
+      "ministry": "HOUSING AND URBAN AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU751_mBLImA.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU751_mBLImA.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 752,
+      "type": "UNSTARRED",
+      "subject": "Functioning of EMRSs",
+      "members": [
+        "Shri Sasikanth Senthil"
+      ],
+      "ministry": "TRIBAL AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU752_OZy03Q.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU752_OZy03Q.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 753,
+      "type": "UNSTARRED",
+      "subject": "Progress under PMFME Scheme",
+      "members": [
+        "Shri Naveen Jindal"
+      ],
+      "ministry": "FOOD PROCESSING INDUSTRIES",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU753_PCAJoe.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU753_PCAJoe.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 754,
+      "type": "UNSTARRED",
+      "subject": "Delay in Infrastructure Projects",
+      "members": [
+        "Shri Anil Yeshwant Desai"
+      ],
+      "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU754_rcGEjz.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU754_rcGEjz.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 755,
+      "type": "UNSTARRED",
+      "subject": "CAFE-III Credit-debit Mechanism",
+      "members": [
+        "Shri Gaurav Gogoi"
+      ],
+      "ministry": "POWER",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU755_ji8fV2.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU755_ji8fV2.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 756,
+      "type": "UNSTARRED",
+      "subject": "Establishment of Low Interest Loan Scheme",
+      "members": [
+        "Shri Manickam Tagore B"
+      ],
+      "ministry": "MICRO, SMALL AND MEDIUM ENTERPRISES",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU756_GPsE3g.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU756_GPsE3g.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 757,
+      "type": "UNSTARRED",
+      "subject": "Ganga Jal Aapurti Yojana in Nawada District of Bihar",
+      "members": [
+        "Shri Sudhakar Singh"
+      ],
+      "ministry": "JAL SHAKTI",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU757_vwUjHa.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU757_vwUjHa.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 758,
+      "type": "UNSTARRED",
+      "subject": "Upgradation and Expansion of National Highways in Telangana",
+      "members": [
+        "Shri Ramasahayam Raghuram Reddy"
+      ],
+      "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU758_OoFaRe.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU758_OoFaRe.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 759,
+      "type": "UNSTARRED",
+      "subject": "Adulteration in Paneer",
+      "members": [
+        "Shri Balwant Baswant Wankhade",
+        "Shri Kishori Lal",
+        "Shri Anto Antony"
+      ],
+      "ministry": "FOOD PROCESSING INDUSTRIES",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU759_qy8jY1.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU759_qy8jY1.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 760,
+      "type": "UNSTARRED",
+      "subject": "National Highway Projects in West Bengal",
+      "members": [
+        "Smt. Rachna Banerjee",
+        "Mr Pathan Yusuf"
+      ],
+      "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU760_fsEa6I.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU760_fsEa6I.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 761,
+      "type": "UNSTARRED",
+      "subject": "Construction of Elevated Corridor at Panjappur",
+      "members": [
+        "Shri Durai Vaiko"
+      ],
+      "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU761_yPRgOU.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU761_yPRgOU.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 762,
+      "type": "UNSTARRED",
+      "subject": "Credit Access and Financial Support for MSMEs",
+      "members": [
+        "Adv Gowaal Kagada Padavi",
+        "Shri Balwant Baswant Wankhade",
+        "Shri Vishaldada Prakashbapu Patil",
+        "Ms. Praniti Sushilkumar Shinde"
+      ],
+      "ministry": "MICRO, SMALL AND MEDIUM ENTERPRISES",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU762_mzAN3q.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU762_mzAN3q.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 763,
+      "type": "UNSTARRED",
+      "subject": "Impact of E20 Petrol on Vehicles and Consumer Grievances",
+      "members": [
+        "Adv Priya Saroj",
+        "Shri Rakesh Rathor"
+      ],
+      "ministry": "PETROLEUM AND NATURAL GAS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU763_gV5Jxd.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU763_gV5Jxd.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 764,
+      "type": "UNSTARRED",
+      "subject": "Provision of Special Low Interest Credit Facilities",
+      "members": [
+        "Shri Vijayakumar Alias Vijay Vasanth"
+      ],
+      "ministry": "MICRO, SMALL AND MEDIUM ENTERPRISES",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU764_NfVTHg.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU764_NfVTHg.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 765,
+      "type": "UNSTARRED",
+      "subject": "Night Landing Facilities at Airports",
+      "members": [
+        "Shri Muhammed Hamdullah Sayeed"
+      ],
+      "ministry": "CIVIL AVIATION",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU765_Asjq0Q.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU765_Asjq0Q.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 766,
+      "type": "UNSTARRED",
+      "subject": "Delay in Completion of RDSS Projects in Wayanad",
+      "members": [
+        "Smt. Priyanka Gandhi Vadra"
+      ],
+      "ministry": "POWER",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU766_01AG6c.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU766_01AG6c.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 767,
+      "type": "UNSTARRED",
+      "subject": "Development of National Highway Infrastructure in Eluru",
+      "members": [
+        "Shri Putta Mahesh Kumar"
+      ],
+      "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU767_TZ48KT.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU767_TZ48KT.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 768,
+      "type": "UNSTARRED",
+      "subject": "Vehicle Scrappage Policy and Recycling Infrastructure",
+      "members": [
+        "Shri Vishweshwar Hegde Kageri",
+        "Shri Rajesh Naranbhai Chudasama",
+        "Shri Chavda Vinod Lakhamshi",
+        "Shri P C Mohan",
+        "Shri Bibhu Prasad Tarai",
+        "Shri Manoj Tiwari",
+        "Shri Janardan Mishra",
+        "Smt. Kamaljeet Sehrawat"
+      ],
+      "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU768_95pks2.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU768_95pks2.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 769,
+      "type": "UNSTARRED",
+      "subject": "Passenger Rights and Compensation",
+      "members": [
+        "Shri Matheswaran V S"
+      ],
+      "ministry": "CIVIL AVIATION",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU769_ZhQqWM.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU769_ZhQqWM.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 770,
+      "type": "UNSTARRED",
+      "subject": "National Highways in Tamil Nadu",
+      "members": [
+        "Dr. T Sumathy Alias Thamizhachi Thangapandian"
+      ],
+      "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU770_Sn2bs1.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU770_Sn2bs1.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 771,
+      "type": "UNSTARRED",
+      "subject": "Environmental violation in National Highway Projects",
+      "members": [
+        "Shri Chandra Prakash Choudhary"
+      ],
+      "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU771_lrRTTj.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU771_lrRTTj.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 772,
+      "type": "UNSTARRED",
+      "subject": "Ethanol Content and Quality of Petrol Supplied by OMCs",
+      "members": [
+        "Shri Subbarayan K",
+        "Shri V K Sreekandan",
+        "Shri M K Raghavan"
+      ],
+      "ministry": "PETROLEUM AND NATURAL GAS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU772_L1zkzQ.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU772_L1zkzQ.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 773,
+      "type": "UNSTARRED",
+      "subject": "Development of Jalgaon Airport",
+      "members": [
+        "Smt. Smita Uday Wagh"
+      ],
+      "ministry": "CIVIL AVIATION",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU773_TdAuWt.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU773_TdAuWt.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 774,
+      "type": "UNSTARRED",
+      "subject": "Inclusion of Kalanga community in STs List",
+      "members": [
+        "Shri Pradeep Purohit"
+      ],
+      "ministry": "TRIBAL AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU774_aOozad.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU774_aOozad.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 775,
+      "type": "UNSTARRED",
+      "subject": "Arakkonam Bypass Road Project in Tamil Nadu",
+      "members": [
+        "Shri Dr. S Jagathratchakan"
+      ],
+      "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU775_1pSb7X.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU775_1pSb7X.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 776,
+      "type": "UNSTARRED",
+      "subject": "Modified UDAN Scheme for Dhanbad",
+      "members": [
+        "Shri Dulu Mahato"
+      ],
+      "ministry": "CIVIL AVIATION",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU776_UhVvSC.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU776_UhVvSC.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 777,
+      "type": "UNSTARRED",
+      "subject": "Displacement of Families due to Mahi Bajaj Sagar and Kadana Dam Projects",
+      "members": [
+        "Shri Rajkumar Roat"
+      ],
+      "ministry": "JAL SHAKTI",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU777_AcCwUo.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU777_AcCwUo.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 778,
+      "type": "UNSTARRED",
+      "subject": "Flights from Rupsi Airport",
+      "members": [
+        "Md. Rakibul Hussain"
+      ],
+      "ministry": "CIVIL AVIATION",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU778_fTSHzv.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU778_fTSHzv.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 779,
+      "type": "UNSTARRED",
+      "subject": "Promotion of Food Processing Industries",
+      "members": [
+        "Shri Suresh Kumar Shetkar"
+      ],
+      "ministry": "FOOD PROCESSING INDUSTRIES",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU779_yXC6JA.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU779_yXC6JA.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 780,
+      "type": "UNSTARRED",
+      "subject": "Road Accidents, Fatalities and Injuries",
+      "members": [
+        "Shri Raja A"
+      ],
+      "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU780_CSw5UL.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU780_CSw5UL.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 781,
+      "type": "UNSTARRED",
+      "subject": "Sharing of Yamuna River Water between Rajasthan and Haryana",
+      "members": [
+        "Shri Amra Ram"
+      ],
+      "ministry": "JAL SHAKTI",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU781_PBXnwW.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU781_PBXnwW.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 782,
+      "type": "UNSTARRED",
+      "subject": "Status of Kochi Outer Ring Road",
+      "members": [
+        "Shri Hibi Eden"
+      ],
+      "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU782_sFfeUa.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU782_sFfeUa.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 783,
+      "type": "UNSTARRED",
+      "subject": "Implementation of PMAY-U in Tamil Nadu",
+      "members": [
+        "Dr. Kalanidhi Veeraswamy"
+      ],
+      "ministry": "HOUSING AND URBAN AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU783_zgJaQ5.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU783_zgJaQ5.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 784,
+      "type": "UNSTARRED",
+      "subject": "Depleting Groundwater in Western Uttar Pradesh",
+      "members": [
+        "Mrs Ruchi Vira",
+        "Shri Pushpendra Saroj",
+        "Adv Priya Saroj"
+      ],
+      "ministry": "JAL SHAKTI",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU784_8zZXaB.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU784_8zZXaB.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 785,
+      "type": "UNSTARRED",
+      "subject": "Kishau Multipurpose Dam Project",
+      "members": [
+        "Ms Kangna Ranaut"
+      ],
+      "ministry": "JAL SHAKTI",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU785_WXrron.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU785_WXrron.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 786,
+      "type": "UNSTARRED",
+      "subject": "Road Connectivity Project between Vadhavan Port and NH-48",
+      "members": [
+        "Dr. Hemant Vishnu Savara"
+      ],
+      "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU786_i5Ffqp.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU786_i5Ffqp.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 787,
+      "type": "UNSTARRED",
+      "subject": "Implementation of NCR Regional Plan–2041",
+      "members": [
+        "Shri Deepender Singh Hooda"
+      ],
+      "ministry": "HOUSING AND URBAN AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU787_kf0ceU.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU787_kf0ceU.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 788,
+      "type": "UNSTARRED",
+      "subject": "Blending in Aviation Turbine Fuel",
+      "members": [
+        "Adv Dean Kuriakose"
+      ],
+      "ministry": "PETROLEUM AND NATURAL GAS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU788_QqjHwd.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU788_QqjHwd.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 789,
+      "type": "UNSTARRED",
+      "subject": "Single Village Scheme for Water Supply",
+      "members": [
+        "Dr. Rajesh Mishra"
+      ],
+      "ministry": "JAL SHAKTI",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU789_otUDxy.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU789_otUDxy.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 790,
+      "type": "UNSTARRED",
+      "subject": "LPG and Gas Supply to MSMEs",
+      "members": [
+        "Shri Shahu Shahaji Chhatrapati"
+      ],
+      "ministry": "PETROLEUM AND NATURAL GAS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU790_oNK1rt.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU790_oNK1rt.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 791,
+      "type": "UNSTARRED",
+      "subject": "Smart Metering and Distribution Sector Reforms",
+      "members": [
+        "Shri Bharatsinhji Shankarji Dabhi",
+        "Shri Krishna Prasad Tenneti",
+        "Shri Nalin Soren",
+        "Shri Ashish Dubey",
+        "Shri Bhojraj Nag",
+        "Shri P P Chaudhary",
+        "Shri Dileshwar Kamait",
+        "Shri Lavu Sri Krishna Devarayalu",
+        "Shri Manish Jaiswal",
+        "Shri Alok Sharma",
+        "Shri Balabhadra Majhi",
+        "Shri Praveen Patel"
+      ],
+      "ministry": "POWER",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU791_4QLLUB.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU791_4QLLUB.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 792,
+      "type": "UNSTARRED",
+      "subject": "Excess Toll Collection",
+      "members": [
+        "Shri S Venkatesan"
+      ],
+      "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU792_D86p8N.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU792_D86p8N.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 793,
+      "type": "UNSTARRED",
+      "subject": "QR-Code Authentication of LPG Cylinders",
+      "members": [
+        "Shri Maddila Gurumoorthy"
+      ],
+      "ministry": "PETROLEUM AND NATURAL GAS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU793_ecQdOS.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU793_ecQdOS.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 794,
+      "type": "UNSTARRED",
+      "subject": "Implementation of DAY-NULM across Telangana",
+      "members": [
+        "Shri Kunduru Raghuveer"
+      ],
+      "ministry": "HOUSING AND URBAN AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU794_FJkx2R.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU794_FJkx2R.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 795,
+      "type": "UNSTARRED",
+      "subject": "Trade Receivables Discounting System",
+      "members": [
+        "Shri B K Parthasarathi",
+        "Shri Lavu Sri Krishna Devarayalu"
+      ],
+      "ministry": "MICRO, SMALL AND MEDIUM ENTERPRISES",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU795_Yw6o1h.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU795_Yw6o1h.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 796,
+      "type": "UNSTARRED",
+      "subject": "Construction of Flyover",
+      "members": [
+        "Shri Sanjay Uttamrao Deshmukh"
+      ],
+      "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU796_lZIttq.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU796_lZIttq.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 797,
+      "type": "UNSTARRED",
+      "subject": "Central Assistance for Palamuru–Rangareddy Lift Irrigation Scheme",
+      "members": [
+        "Dr. Mallu Ravi"
+      ],
+      "ministry": "JAL SHAKTI",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU797_cw7PB5.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU797_cw7PB5.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 798,
+      "type": "UNSTARRED",
+      "subject": "Tribal Development Schemes",
+      "members": [
+        "Shri Anup Sanjay Dhotre"
+      ],
+      "ministry": "TRIBAL AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU798_UEOenT.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU798_UEOenT.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 799,
+      "type": "UNSTARRED",
+      "subject": "Stray Cattle on Highways",
+      "members": [
+        "Shri Selvaganapathi T.M."
+      ],
+      "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU799_ubhJ3c.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU799_ubhJ3c.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 800,
+      "type": "UNSTARRED",
+      "subject": "Technical Glitch in Boeing 737 MAX Aircraft",
+      "members": [
+        "Shri Brijendra Singh Ola",
+        "Adv. Adoor Prakash",
+        "Shri Kishori Lal",
+        "Smt. Sanjna Jatav",
+        "Shri Rahul Kaswan"
+      ],
+      "ministry": "CIVIL AVIATION",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU800_EMCi8e.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU800_EMCi8e.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 801,
+      "type": "UNSTARRED",
+      "subject": "Implementation of Climate Action Plans in Visakhapatnam",
+      "members": [
+        "Shri Sribharat Mathukumilli"
+      ],
+      "ministry": "HOUSING AND URBAN AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU801_OPUX5j.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU801_OPUX5j.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 802,
+      "type": "UNSTARRED",
+      "subject": "Credit Guarantee Fund Trust for MSEs",
+      "members": [
+        "Dr. Mohammad Jawed"
+      ],
+      "ministry": "MICRO, SMALL AND MEDIUM ENTERPRISES",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU802_BAia9O.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU802_BAia9O.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 803,
+      "type": "UNSTARRED",
+      "subject": "National Highway Link in West Bengal",
+      "members": [
+        "Shri Kartick Chandra Paul"
+      ],
+      "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU803_uSxgTt.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU803_uSxgTt.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 804,
+      "type": "UNSTARRED",
+      "subject": "Abandoned Properties in Uttar Pradesh",
+      "members": [
+        "Shri Pushpendra Saroj"
+      ],
+      "ministry": "HOUSING AND URBAN AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU804_erplap.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU804_erplap.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 805,
+      "type": "UNSTARRED",
+      "subject": "Regularisation of Colonies by DDA",
+      "members": [
+        "Shri Ramvir Singh Bidhuri"
+      ],
+      "ministry": "HOUSING AND URBAN AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU805_O0Bg5N.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU805_O0Bg5N.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 806,
+      "type": "UNSTARRED",
+      "subject": "Implementation of Samudra Manthan Scheme",
+      "members": [
+        "Adv K. Francis George"
+      ],
+      "ministry": "PETROLEUM AND NATURAL GAS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU806_88w2SI.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU806_88w2SI.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 807,
+      "type": "UNSTARRED",
+      "subject": "Implementation of PMFME Scheme",
+      "members": [
+        "Shri Lavu Sri Krishna Devarayalu"
+      ],
+      "ministry": "FOOD PROCESSING INDUSTRIES",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU807_2RCXK8.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU807_2RCXK8.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 808,
+      "type": "UNSTARRED",
+      "subject": "Groundwater Depletion and Drinking Water Security in Kolar District",
+      "members": [
+        "Shri M Mallesh Babu"
+      ],
+      "ministry": "JAL SHAKTI",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU808_xaXuz9.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU808_xaXuz9.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 809,
+      "type": "UNSTARRED",
+      "subject": "Unauthorised construction in Government Quarters",
+      "members": [
+        "Shri Sher Singh Ghubaya"
+      ],
+      "ministry": "HOUSING AND URBAN AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU809_LWC5i7.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU809_LWC5i7.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 810,
+      "type": "UNSTARRED",
+      "subject": "Protection of Tribal Land Rights in Andhra Pradesh",
+      "members": [
+        "Shri P V Midhun Reddy"
+      ],
+      "ministry": "TRIBAL AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU810_Rt1UqX.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU810_Rt1UqX.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 811,
+      "type": "UNSTARRED",
+      "subject": "Strengthening of Flight Services",
+      "members": [
+        "Dr. Prabha Mallikarjun"
+      ],
+      "ministry": "CIVIL AVIATION",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU811_cwU2HK.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU811_cwU2HK.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 812,
+      "type": "UNSTARRED",
+      "subject": "Processing and Packaging Agricultural Produce",
+      "members": [
+        "Shri Gurmeet Singh Meet Hayer"
+      ],
+      "ministry": "FOOD PROCESSING INDUSTRIES",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU812_7zbyAN.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU812_7zbyAN.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 813,
+      "type": "UNSTARRED",
+      "subject": "Performance-Rating Framework for National Highway Corridors",
+      "members": [
+        "Dr. Kirsan Namdeo"
+      ],
+      "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU813_eIOaHf.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU813_eIOaHf.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 814,
+      "type": "UNSTARRED",
+      "subject": "Road Accidents",
+      "members": [
+        "Prof. Sougata Ray"
+      ],
+      "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU814_rmBs1Z.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU814_rmBs1Z.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 815,
+      "type": "UNSTARRED",
+      "subject": "PMUY Connections and LPG Subsidy in Maharashtra",
+      "members": [
+        "Shri Tatkare Sunil Dattatrey"
+      ],
+      "ministry": "PETROLEUM AND NATURAL GAS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU815_cbglO0.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU815_cbglO0.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 816,
+      "type": "UNSTARRED",
+      "subject": "Development of National Highways",
+      "members": [
+        "Dr. Shrikant Eknath Shinde",
+        "Shri Ravindra Dattaram Waikar",
+        "Dr. D. Purandeswari",
+        "Shri Vishaldada Prakashbapu Patil",
+        "Shri Naresh Ganpat Mhaske"
+      ],
+      "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU816_gMMNNk.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU816_gMMNNk.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 817,
+      "type": "UNSTARRED",
+      "subject": "Establishment of Climate Finance Fund",
+      "members": [
+        "Shri Balashowry Vallabhaneni"
+      ],
+      "ministry": "MICRO, SMALL AND MEDIUM ENTERPRISES",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU817_gM9mh6.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU817_gM9mh6.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 818,
+      "type": "UNSTARRED",
+      "subject": "Food Processing Hub in Purvanchal",
+      "members": [
+        "Shri Rajeev Rai"
+      ],
+      "ministry": "FOOD PROCESSING INDUSTRIES",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU818_AnD7xN.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU818_AnD7xN.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 819,
+      "type": "UNSTARRED",
+      "subject": "Road Construction Works under CRIF",
+      "members": [
+        "Shri Vijay Baghel"
+      ],
+      "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU819_SvsnNO.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU819_SvsnNO.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 820,
+      "type": "UNSTARRED",
+      "subject": "Affordability of LPG under PMUY in Tamil Nadu",
+      "members": [
+        "Shri Navaskani K"
+      ],
+      "ministry": "PETROLEUM AND NATURAL GAS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU820_0QkH6p.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU820_0QkH6p.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 821,
+      "type": "UNSTARRED",
+      "subject": "Aerotropolis Project at Sikar-Jaipur Border",
+      "members": [
+        "Shri Rao Rajendra Singh"
+      ],
+      "ministry": "CIVIL AVIATION",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU821_QqvmpZ.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU821_QqvmpZ.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 822,
+      "type": "UNSTARRED",
+      "subject": "Privatisation of Electricity Distribution System",
+      "members": [
+        "Shri Kuldeep Indora"
+      ],
+      "ministry": "POWER",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU822_6KhDaz.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU822_6KhDaz.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 823,
+      "type": "UNSTARRED",
+      "subject": "Safety Concerns in Government Quarters at Sarojini Nagar",
+      "members": [
+        "Shri Ashok Kumar Rawat"
+      ],
+      "ministry": "HOUSING AND URBAN AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU823_F8SrT6.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU823_F8SrT6.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 824,
+      "type": "UNSTARRED",
+      "subject": "LPG Connections and PNG Connectivity under CGD Networks",
+      "members": [
+        "Shri Abhishek Banerjee"
+      ],
+      "ministry": "PETROLEUM AND NATURAL GAS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU824_llqnRI.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU824_llqnRI.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 825,
+      "type": "UNSTARRED",
+      "subject": "Flights from Saharanpur Airport",
+      "members": [
+        "Shri Imran Masood"
+      ],
+      "ministry": "CIVIL AVIATION",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU825_UCfJhX.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU825_UCfJhX.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 826,
+      "type": "UNSTARRED",
+      "subject": "Impact of E20 Blending on Vehicles and Consumers",
+      "members": [
+        "Shri Azad Kirti Jha"
+      ],
+      "ministry": "PETROLEUM AND NATURAL GAS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU826_Jh3llI.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU826_Jh3llI.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 827,
+      "type": "UNSTARRED",
+      "subject": "Angikaar 2025 Campaign",
+      "members": [
+        "Dr. Shivaji Bandappa Kalge",
+        "Smt. Delkar Kalaben Mohanbhai"
+      ],
+      "ministry": "HOUSING AND URBAN AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU827_nSonej.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU827_nSonej.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 828,
+      "type": "UNSTARRED",
+      "subject": "Strengthening of Flight Training Infrastructure",
+      "members": [
+        "Shri Tangella Uday Srinivas"
+      ],
+      "ministry": "CIVIL AVIATION",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU828_pnoLuu.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU828_pnoLuu.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 829,
+      "type": "UNSTARRED",
+      "subject": "Namami Gange Programme in Gujarat",
+      "members": [
+        "Shri Chavda Vinod Lakhamshi"
+      ],
+      "ministry": "JAL SHAKTI",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU829_4U0FBC.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU829_4U0FBC.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 830,
+      "type": "UNSTARRED",
+      "subject": "Flood-affected Villages in Uttar Pradesh",
+      "members": [
+        "Adv Priya Saroj"
+      ],
+      "ministry": "JAL SHAKTI",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU830_y98gy0.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU830_y98gy0.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 831,
+      "type": "UNSTARRED",
+      "subject": "Implementation of Vehicle Scrapping Policy",
+      "members": [
+        "Shri Kesineni Sivanath"
+      ],
+      "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU831_ndUwxh.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU831_ndUwxh.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 832,
+      "type": "UNSTARRED",
+      "subject": "Strengthening Road Safety on National Highways",
+      "members": [
+        "Dr. D M Kathir Anand"
+      ],
+      "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU832_bVlXZe.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU832_bVlXZe.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 833,
+      "type": "UNSTARRED",
+      "subject": "Polavaram National Irrigation Project",
+      "members": [
+        "Dr. D. Purandeswari"
+      ],
+      "ministry": "JAL SHAKTI",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU833_W69Hbb.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU833_W69Hbb.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 834,
+      "type": "UNSTARRED",
+      "subject": "Legislation for Quality and Safety of Public Infrastructure",
+      "members": [
+        "Shri Parshottambhai Rupala"
+      ],
+      "ministry": "HOUSING AND URBAN AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU834_1M26BJ.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU834_1M26BJ.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 835,
+      "type": "UNSTARRED",
+      "subject": "Urban Infrastructure in Khajuraho",
+      "members": [
+        "Shri Vishnu Datt Sharma"
+      ],
+      "ministry": "HOUSING AND URBAN AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU835_5NTcsf.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU835_5NTcsf.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 836,
+      "type": "UNSTARRED",
+      "subject": "Dues under ST Scholarship Schemes",
+      "members": [
+        "Shri Radhakrishna"
+      ],
+      "ministry": "TRIBAL AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU836_Bu9Qi3.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU836_Bu9Qi3.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 837,
+      "type": "UNSTARRED",
+      "subject": "Funding of National River Conservation Plan",
+      "members": [
+        "Shri Eswarasamy K"
+      ],
+      "ministry": "JAL SHAKTI",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU837_qeaFiW.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU837_qeaFiW.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 838,
+      "type": "UNSTARRED",
+      "subject": "Bengaluru Metro Phase-2",
+      "members": [
+        "Shri P C Mohan"
+      ],
+      "ministry": "HOUSING AND URBAN AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU838_EHLc46.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU838_EHLc46.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 839,
+      "type": "UNSTARRED",
+      "subject": "Affordable Chartered Flights from Gulf Region",
+      "members": [
+        "Shri V K Sreekandan"
+      ],
+      "ministry": "CIVIL AVIATION",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU839_swJjFA.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU839_swJjFA.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 840,
+      "type": "UNSTARRED",
+      "subject": "Progress of Ongoing Tribal Development Schemes",
+      "members": [
+        "Shri Manoj Kumar"
+      ],
+      "ministry": "TRIBAL AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU840_C279LA.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU840_C279LA.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 841,
+      "type": "UNSTARRED",
+      "subject": "Development of NH-766",
+      "members": [
+        "Shri M K Raghavan"
+      ],
+      "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU841_0r2MTg.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU841_0r2MTg.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 842,
+      "type": "UNSTARRED",
+      "subject": "Online Data Portal for the Power Sector",
+      "members": [
+        "Shri Karti P Chidambaram"
+      ],
+      "ministry": "POWER",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU842_gF8u3u.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU842_gF8u3u.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 843,
+      "type": "UNSTARRED",
+      "subject": "Installation of Smart Meters in Madhya Pradesh",
+      "members": [
+        "Shri Gyaneshwar Patil"
+      ],
+      "ministry": "POWER",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU843_3gDmkL.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU843_3gDmkL.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 844,
+      "type": "UNSTARRED",
+      "subject": "Identification of Polluted River Stretches under NRCP in Odisha",
+      "members": [
+        "Dr. Sambit Patra"
+      ],
+      "ministry": "JAL SHAKTI",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU844_jyRlRA.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU844_jyRlRA.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 845,
+      "type": "UNSTARRED",
+      "subject": "Underutilised Airports",
+      "members": [
+        "Shri Brijendra Singh Ola"
+      ],
+      "ministry": "CIVIL AVIATION",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU845_PDNMeo.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU845_PDNMeo.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 846,
+      "type": "UNSTARRED",
+      "subject": "Declining Water Levels in Major Reservoirs",
+      "members": [
+        "Adv. Adoor Prakash"
+      ],
+      "ministry": "JAL SHAKTI",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU846_8MZOvU.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU846_8MZOvU.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 847,
+      "type": "UNSTARRED",
+      "subject": "PNG and CNG Infrastructure in West Bengal",
+      "members": [
+        "Shri Raju Bista"
+      ],
+      "ministry": "PETROLEUM AND NATURAL GAS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU847_JQrxv9.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU847_JQrxv9.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 848,
+      "type": "UNSTARRED",
+      "subject": "Decarbonisation of Road Freight",
+      "members": [
+        "Shri Rahul Kaswan"
+      ],
+      "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU848_6mf3fP.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU848_6mf3fP.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 849,
+      "type": "UNSTARRED",
+      "subject": "Construction of Roads in Dharashiv Region",
+      "members": [
+        "Shri Omprakash Bhupalsinh Alias Pavan Rajenimbalkar"
+      ],
+      "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU849_jtK1L3.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU849_jtK1L3.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 850,
+      "type": "UNSTARRED",
+      "subject": "Energy Efficient Cooling System",
+      "members": [
+        "Shri Bibhu Prasad Tarai",
+        "Smt. Poonamben Hematbhai Maadam",
+        "Smt. Bijuli Kalita Medhi",
+        "Shri Pratap Chandra Sarangi",
+        "Smt. Kamaljeet Sehrawat"
+      ],
+      "ministry": "FOOD PROCESSING INDUSTRIES",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU850_tzMUok.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU850_tzMUok.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 851,
+      "type": "UNSTARRED",
+      "subject": "Construction of Service Roads on National Highway-48",
+      "members": [
+        "Smt. Shobhanaben Mahendrasinh Baraiya"
+      ],
+      "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU851_5LiEQ2.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU851_5LiEQ2.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 852,
+      "type": "UNSTARRED",
+      "subject": "Projects Sanctioned under RDSS in Barmer",
+      "members": [
+        "Shri Ummeda Ram Beniwal"
+      ],
+      "ministry": "POWER",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU852_hqNlMX.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU852_hqNlMX.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 853,
+      "type": "UNSTARRED",
+      "subject": "Financial Assistance to MSME Industrial Units in Haryana",
+      "members": [
+        "Shri Jai Parkash"
+      ],
+      "ministry": "MICRO, SMALL AND MEDIUM ENTERPRISES",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU853_svIGxB.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU853_svIGxB.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 854,
+      "type": "UNSTARRED",
+      "subject": "Interchange at Delhi-Mumbai Expressway",
+      "members": [
+        "Shri Murari Lal Meena"
+      ],
+      "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU854_HfYUnC.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU854_HfYUnC.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 855,
+      "type": "UNSTARRED",
+      "subject": "Development of NH-744",
+      "members": [
+        "Shri N K Premachandran"
+      ],
+      "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU855_uJ9NKV.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU855_uJ9NKV.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 856,
+      "type": "UNSTARRED",
+      "subject": "Basic Amenities to Homeless and EWS",
+      "members": [
+        "Mr Pathan Yusuf"
+      ],
+      "ministry": "HOUSING AND URBAN AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU856_0RYay1.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU856_0RYay1.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 857,
+      "type": "UNSTARRED",
+      "subject": "Beneficiaries under PMAY‑U",
+      "members": [
+        "Shri Asaduddin Owaisi"
+      ],
+      "ministry": "HOUSING AND URBAN AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU857_Qw70JN.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU857_Qw70JN.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 858,
+      "type": "UNSTARRED",
+      "subject": "Assessment of Post-Harvest Losses",
+      "members": [
+        "Dr. Gumma Thanuja Rani"
+      ],
+      "ministry": "FOOD PROCESSING INDUSTRIES",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU858_1nGT57.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU858_1nGT57.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 859,
+      "type": "UNSTARRED",
+      "subject": "Suspension of Air Service of Scheduled Airlines",
+      "members": [
+        "Shri Jai Prakash"
+      ],
+      "ministry": "CIVIL AVIATION",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU859_LlA3sJ.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU859_LlA3sJ.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 860,
+      "type": "UNSTARRED",
+      "subject": "Universal Coverage under Jal Jeevan Mission",
+      "members": [
+        "Smt. Delkar Kalaben Mohanbhai",
+        "Dr. Shivaji Bandappa Kalge",
+        "Shri Gyaneshwar Patil"
+      ],
+      "ministry": "JAL SHAKTI",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU860_3MrbsS.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU860_3MrbsS.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 861,
+      "type": "UNSTARRED",
+      "subject": "Flight from Solapur Airport",
+      "members": [
+        "Ms. Praniti Sushilkumar Shinde"
+      ],
+      "ministry": "CIVIL AVIATION",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU861_tj6G87.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU861_tj6G87.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 862,
+      "type": "UNSTARRED",
+      "subject": "Rejuvenation and Pollution Abatement Plans for Godavari River",
+      "members": [
+        "Shri G M Harish Balayogi"
+      ],
+      "ministry": "JAL SHAKTI",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU862_T9usku.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU862_T9usku.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 863,
+      "type": "UNSTARRED",
+      "subject": "Settlement of Claims under FRA, 2006",
+      "members": [
+        "Shri Darshan Singh Choudhary"
+      ],
+      "ministry": "TRIBAL AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU863_1ROdeB.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU863_1ROdeB.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 864,
+      "type": "UNSTARRED",
+      "subject": "Special Credit Linked Capital Subsidy Scheme",
+      "members": [
+        "Shri Balram Naik Porika"
+      ],
+      "ministry": "MICRO, SMALL AND MEDIUM ENTERPRISES",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU864_ZRVX5D.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU864_ZRVX5D.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 865,
+      "type": "UNSTARRED",
+      "subject": "Development of Indigenous Commercial Aircraft",
+      "members": [
+        "Shri Manish Tewari"
+      ],
+      "ministry": "CIVIL AVIATION",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU865_gBfigh.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU865_gBfigh.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 866,
+      "type": "UNSTARRED",
+      "subject": "Mass Rapid Transit System for Mysuru",
+      "members": [
+        "Shri Yaduveer Wadiyar"
+      ],
+      "ministry": "HOUSING AND URBAN AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU866_BlRPhf.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU866_BlRPhf.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 867,
+      "type": "UNSTARRED",
+      "subject": "Percentage of FHTCs in Uttar Pradesh",
+      "members": [
+        "Shri Neeraj Maurya",
+        "Shri Harendra Singh Malik"
+      ],
+      "ministry": "JAL SHAKTI",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU867_5E3yWX.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU867_5E3yWX.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 868,
+      "type": "UNSTARRED",
+      "subject": "Swachh Survekshan Assessment and Legacy Waste Remediation in Bengaluru",
+      "members": [
+        "Shri Tejasvi Surya"
+      ],
+      "ministry": "HOUSING AND URBAN AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU868_Iya7zr.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU868_Iya7zr.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 869,
+      "type": "UNSTARRED",
+      "subject": "Increase in Airfare",
+      "members": [
+        "Shri E T Mohammed Basheer"
+      ],
+      "ministry": "CIVIL AVIATION",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU869_XegwEE.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU869_XegwEE.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 870,
+      "type": "UNSTARRED",
+      "subject": "Integrated Cold Chain & Value Addition Infrastructure and CEFPPC Schemes",
+      "members": [
+        "Shri Appalanaidu Kalisetti"
+      ],
+      "ministry": "FOOD PROCESSING INDUSTRIES",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU870_8AbQYt.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU870_8AbQYt.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 871,
+      "type": "UNSTARRED",
+      "subject": "Implementation and Monitoring of PMEGP",
+      "members": [
+        "Shri Anurag Singh Thakur"
+      ],
+      "ministry": "MICRO, SMALL AND MEDIUM ENTERPRISES",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU871_K43ZiA.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU871_K43ZiA.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 872,
+      "type": "UNSTARRED",
+      "subject": "Disposal of Sludge",
+      "members": [
+        "Shri Trivendra Singh Rawat"
+      ],
+      "ministry": "JAL SHAKTI",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU872_LwnR5s.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU872_LwnR5s.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 873,
+      "type": "UNSTARRED",
+      "subject": "Hostels for ST Students",
+      "members": [
+        "Shri Sudama Prasad"
+      ],
+      "ministry": "TRIBAL AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU873_BtxS1r.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU873_BtxS1r.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 874,
+      "type": "UNSTARRED",
+      "subject": "Financial Assistance for Maintenance of Rivers",
+      "members": [
+        "Shri Ramprit Mandal",
+        "Shri Dinesh Chandra Yadav"
+      ],
+      "ministry": "JAL SHAKTI",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU874_sKvc34.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU874_sKvc34.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 875,
+      "type": "UNSTARRED",
+      "subject": "PM-eBus Sewa Scheme in Maharashtra",
+      "members": [
+        "Dr. Amol Ramsing Kolhe"
+      ],
+      "ministry": "HOUSING AND URBAN AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU875_Cw5MSL.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU875_Cw5MSL.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 876,
+      "type": "UNSTARRED",
+      "subject": "Development of Aviation Infrastructure in Odisha",
+      "members": [
+        "Shri Sukanta Kumar Panigrahi"
+      ],
+      "ministry": "CIVIL AVIATION",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU876_08D84q.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU876_08D84q.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 877,
+      "type": "UNSTARRED",
+      "subject": "Performance and Beneficiary Coverage under PM SVANidhi in Puducherry",
+      "members": [
+        "Shri Ve Vaithilingam"
+      ],
+      "ministry": "HOUSING AND URBAN AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU877_zVGHbo.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU877_zVGHbo.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 878,
+      "type": "UNSTARRED",
+      "subject": "Projects Sanctioned under Namami Gange Programme in Bhagalpur",
+      "members": [
+        "Shri Ajay Kumar Mandal"
+      ],
+      "ministry": "JAL SHAKTI",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU878_VxVxkV.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU878_VxVxkV.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 879,
+      "type": "UNSTARRED",
+      "subject": "Status of National Highways in Bulandshahr",
+      "members": [
+        "Dr. Bhola Singh"
+      ],
+      "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU879_O01iPl.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU879_O01iPl.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 880,
+      "type": "UNSTARRED",
+      "subject": "Development of Purandar Airport",
+      "members": [
+        "Shri Shrirang Appa Chandu Barne"
+      ],
+      "ministry": "CIVIL AVIATION",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU880_0tAaRo.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU880_0tAaRo.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 881,
+      "type": "UNSTARRED",
+      "subject": "Drainage along National Highway-727",
+      "members": [
+        "Shri Sunil Kumar"
+      ],
+      "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU881_z4eLbO.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU881_z4eLbO.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 882,
+      "type": "UNSTARRED",
+      "subject": "Implementation of Jal Jeevan Mission in Uttarakhand",
+      "members": [
+        "Shri Ajay Bhatt"
+      ],
+      "ministry": "JAL SHAKTI",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU882_sSoa5c.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU882_sSoa5c.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 883,
+      "type": "UNSTARRED",
+      "subject": "Beneficiaries in Hassan City Corporation under PMAY-U 2.0",
+      "members": [
+        "Shri Shreyas M Patel"
+      ],
+      "ministry": "HOUSING AND URBAN AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU883_cbUQIY.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU883_cbUQIY.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 884,
+      "type": "UNSTARRED",
+      "subject": "Implementation of Jal Jeevan Mission 2.0 in Bastar",
+      "members": [
+        "Shri Mahesh Kashyap"
+      ],
+      "ministry": "JAL SHAKTI",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU884_EnfPSq.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU884_EnfPSq.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 885,
+      "type": "UNSTARRED",
+      "subject": "Operational Life of Aircraft",
+      "members": [
+        "Shri Virendra Singh"
+      ],
+      "ministry": "CIVIL AVIATION",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU885_gaZYeC.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU885_gaZYeC.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 886,
+      "type": "UNSTARRED",
+      "subject": "Inclusion of Tribes in ST List",
+      "members": [
+        "Shri Sachithanantham R"
+      ],
+      "ministry": "TRIBAL AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU886_ZKLhBx.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU886_ZKLhBx.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 887,
+      "type": "UNSTARRED",
+      "subject": "Passenger Complaints",
+      "members": [
+        "Dr. Ganapathy Rajkumar P",
+        "Thiru Thanga Tamilselvan"
+      ],
+      "ministry": "CIVIL AVIATION",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU887_M27dnd.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU887_M27dnd.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 888,
+      "type": "UNSTARRED",
+      "subject": "Assistance Provided to Maharashtra under PMKSY",
+      "members": [
+        "Smt. Supriya Sule",
+        "Shri Mohite Patil Dhairyasheel Rajsinh"
+      ],
+      "ministry": "FOOD PROCESSING INDUSTRIES",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU888_LCDVBG.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU888_LCDVBG.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 889,
+      "type": "UNSTARRED",
+      "subject": "Sale of Ethanol-blended Petrol and its Impact on Price of Petrol",
+      "members": [
+        "Shri T R Baalu"
+      ],
+      "ministry": "PETROLEUM AND NATURAL GAS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU889_RNNQrm.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU889_RNNQrm.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 890,
+      "type": "UNSTARRED",
+      "subject": "Strengthening Road Safety through Safety Audits",
+      "members": [
+        "Shri Vishaldada Prakashbapu Patil"
+      ],
+      "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU890_9PtmmN.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU890_9PtmmN.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 891,
+      "type": "UNSTARRED",
+      "subject": "Implementation of PMKSY in Jharkhand",
+      "members": [
+        "Shri Vishnu Dayal Ram"
+      ],
+      "ministry": "JAL SHAKTI",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU891_s6Iact.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU891_s6Iact.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 892,
+      "type": "UNSTARRED",
+      "subject": "Safety Measures at Pakyong Airport",
+      "members": [
+        "Dr. Indra Hang Subba"
+      ],
+      "ministry": "CIVIL AVIATION",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU892_W0rhns.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU892_W0rhns.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 893,
+      "type": "UNSTARRED",
+      "subject": "Availability and Prices of LPG Cylinders",
+      "members": [
+        "Smt. Geniben Nagaji Thakor"
+      ],
+      "ministry": "PETROLEUM AND NATURAL GAS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU893_ro554r.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU893_ro554r.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 894,
+      "type": "UNSTARRED",
+      "subject": "National Highway Projects in Telangana",
+      "members": [
+        "Shri Madhavaneni Raghunandan Rao"
+      ],
+      "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU894_Tfobp2.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU894_Tfobp2.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 895,
+      "type": "UNSTARRED",
+      "subject": "Decline in International Crude Oil Prices and Retail Fuel Prices",
+      "members": [
+        "Shri Anand Bhadauria",
+        "Shri Dharmendra Yadav"
+      ],
+      "ministry": "PETROLEUM AND NATURAL GAS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU895_jvWkL8.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU895_jvWkL8.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 896,
+      "type": "UNSTARRED",
+      "subject": "Import of Crude Oil and Petroleum Products",
+      "members": [
+        "Dr. Thirumaavalavan Tholkappiyan"
+      ],
+      "ministry": "PETROLEUM AND NATURAL GAS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU896_EOgyNx.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU896_EOgyNx.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 897,
+      "type": "UNSTARRED",
+      "subject": "Indrapuri Reservoir Project in Bihar",
+      "members": [
+        "Shri Raja Ram Singh"
+      ],
+      "ministry": "JAL SHAKTI",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU897_E9cXdZ.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU897_E9cXdZ.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 898,
+      "type": "UNSTARRED",
+      "subject": "Rejuvenation of Polluted Rivers in Goa",
+      "members": [
+        "Shri Captain Viriato Fernandes"
+      ],
+      "ministry": "JAL SHAKTI",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU898_vmWJAq.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU898_vmWJAq.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 899,
+      "type": "UNSTARRED",
+      "subject": "Development of Birsi Airport under UDAN Scheme",
+      "members": [
+        "Smt. Bharti Pardhi"
+      ],
+      "ministry": "CIVIL AVIATION",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU899_tlcWSH.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU899_tlcWSH.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 900,
+      "type": "UNSTARRED",
+      "subject": "Losses caused by River Erosion",
+      "members": [
+        "Shri Ramashankar  Vidharthi Rajbhar"
+      ],
+      "ministry": "JAL SHAKTI",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU900_hD7GWT.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU900_hD7GWT.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 901,
+      "type": "UNSTARRED",
+      "subject": "Inclusion of Kol Community in STs List",
+      "members": [
+        "Shri Ujjwal Raman Singh"
+      ],
+      "ministry": "TRIBAL AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU901_lzYpWi.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU901_lzYpWi.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 902,
+      "type": "UNSTARRED",
+      "subject": "Exploration and Production Projects of Oil PSUs",
+      "members": [
+        "Smt. Pratima Mondal"
+      ],
+      "ministry": "PETROLEUM AND NATURAL GAS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU902_sF8Xzs.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU902_sF8Xzs.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 903,
+      "type": "UNSTARRED",
+      "subject": "Cashless Treatment for Road Accident Victims",
+      "members": [
+        "Ms Iqra Choudhary"
+      ],
+      "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU903_FVCI4H.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU903_FVCI4H.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 904,
+      "type": "UNSTARRED",
+      "subject": "Flood Management and Border Areas Programme",
+      "members": [
+        "Dr. Sanjay Jaiswal"
+      ],
+      "ministry": "JAL SHAKTI",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU904_41uNBp.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU904_41uNBp.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 905,
+      "type": "UNSTARRED",
+      "subject": "Increase in Bitumen Prices",
+      "members": [
+        "Shri Richard Vanlalhmangaiha"
+      ],
+      "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU905_GjutoL.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU905_GjutoL.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 906,
+      "type": "UNSTARRED",
+      "subject": "Improvement in Social Indicators for Tribals",
+      "members": [
+        "Smt. Krishna Devi Shivshankar Patel"
+      ],
+      "ministry": "TRIBAL AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU906_HCLaWP.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU906_HCLaWP.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 907,
+      "type": "UNSTARRED",
+      "subject": "Flood Control and Desilting of Bhagirathi and Padma Rivers",
+      "members": [
+        "Md Abu Taher Khan"
+      ],
+      "ministry": "JAL SHAKTI",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU907_T6mwFj.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU907_T6mwFj.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 908,
+      "type": "UNSTARRED",
+      "subject": "Risk of Automatic Electricity Disconnection",
+      "members": [
+        "Shri G Kumar Naik"
+      ],
+      "ministry": "POWER",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU908_z1LM84.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU908_z1LM84.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 909,
+      "type": "UNSTARRED",
+      "subject": "Domestic Crude Oil Production",
+      "members": [
+        "Shri Ramprit Mandal"
+      ],
+      "ministry": "PETROLEUM AND NATURAL GAS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU909_5yryuU.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU909_5yryuU.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 910,
+      "type": "UNSTARRED",
+      "subject": "Reduction in Prices of Petroleum Products and LPG",
+      "members": [
+        "Shri Dharmendra Yadav"
+      ],
+      "ministry": "PETROLEUM AND NATURAL GAS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU910_dwMWuc.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU910_dwMWuc.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 911,
+      "type": "UNSTARRED",
+      "subject": "Expansion of Aviation Network under RCS - UDAN 2.0",
+      "members": [
+        "Shri Rajiv Pratap Rudy"
+      ],
+      "ministry": "CIVIL AVIATION",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU911_9mGzZN.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU911_9mGzZN.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 912,
+      "type": "UNSTARRED",
+      "subject": "Mega Food Parks in North Eastern Region",
+      "members": [
+        "Shri Joyanta Basumatary"
+      ],
+      "ministry": "FOOD PROCESSING INDUSTRIES",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU912_i4a2id.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU912_i4a2id.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 913,
+      "type": "UNSTARRED",
+      "subject": "Development of Airports under UDAN Scheme",
+      "members": [
+        "Shri Bidyut Baran Mahato"
+      ],
+      "ministry": "CIVIL AVIATION",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU913_l3XYkM.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU913_l3XYkM.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 914,
+      "type": "UNSTARRED",
+      "subject": "Development Schemes for ST-dominated Areas",
+      "members": [
+        "Dr. Faggan Singh Kulaste"
+      ],
+      "ministry": "TRIBAL AFFAIRS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU914_BvbrGT.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU914_BvbrGT.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 915,
+      "type": "UNSTARRED",
+      "subject": "Commercial Flights from Salonibari Airport",
+      "members": [
+        "Shri Ranjit Dutta"
+      ],
+      "ministry": "CIVIL AVIATION",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU915_tfIX4v.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU915_tfIX4v.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 916,
+      "type": "UNSTARRED",
+      "subject": "Food Irradiation Units in Rangareddy and Vikarabad Districts",
+      "members": [
+        "Shri Konda Vishweshwar Reddy"
+      ],
+      "ministry": "FOOD PROCESSING INDUSTRIES",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU916_6mZ2cn.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU916_6mZ2cn.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 917,
+      "type": "UNSTARRED",
+      "subject": "Construction of Taxi Track at Belagavi Airport",
+      "members": [
+        "Shri Jagadish Shettar"
+      ],
+      "ministry": "CIVIL AVIATION",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU917_z1Qvri.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU917_z1Qvri.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 918,
+      "type": "UNSTARRED",
+      "subject": "Expansion of Regional Air Connectivity in Himachal Pradesh",
+      "members": [
+        "Shri Suresh Kumar Kashyap"
+      ],
+      "ministry": "CIVIL AVIATION",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU918_Z6ZdNy.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU918_Z6ZdNy.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 919,
+      "type": "UNSTARRED",
+      "subject": "Implementation of Bharatmala Pariyojana in Karnataka",
+      "members": [
+        "Dr. K Sudhakar"
+      ],
+      "ministry": "ROAD TRANSPORT AND HIGHWAYS",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU919_E0P5Oc.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU919_E0P5Oc.pdf?source=lsapps",
+      "supplementary": false
+    },
+    {
+      "house": "ls",
+      "lok_sabha": 18,
+      "session": 9,
+      "question_no": 920,
+      "type": "UNSTARRED",
+      "subject": "Implementation of  MSMEs Development (Amendment) Act, 2026",
+      "members": [
+        "Dr. K Sudhakar",
+        "Smt. Bijuli Kalita Medhi",
+        "Shri Dhairyasheel Sambhajirao Mane",
+        "Shri Mukeshkumar Chandrakaant Dalal",
+        "Shri Sudheer Gupta",
+        "Shri Ramesh Awasthi",
+        "Shri Chavan Ravindra Vasantrao",
+        "Smt. Shobhanaben Mahendrasinh Baraiya",
+        "Shri Pradeep Kumar Singh",
+        "Shri Vijay Baghel",
+        "Shri Krishna Prasad Tenneti",
+        "Shri Damodar Agrawal",
+        "Shri Hasmukhbhai Somabhai Patel",
+        "Shri Khagen Murmu",
+        "Shri Amar Sharadrao Kale",
+        "Dr. Bhola Singh"
+      ],
+      "ministry": "MICRO, SMALL AND MEDIUM ENTERPRISES",
+      "date": "24.12.2026",
+      "pdf_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU920_eBgw2B.pdf?source=lsapps",
+      "pdf_url_hindi": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU920_eBgw2B.pdf?source=lsapps",
+      "supplementary": false
     }
   ],
-  "count": 750,
+  "count": 1000,
   "house": "ls",
   "bucket": "ls-LS18-S9"
 }

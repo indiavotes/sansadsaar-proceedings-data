@@ -1,0 +1,28 @@
+# SansadSaar proceedings data
+
+> Data files for debates and questions in the Lok Sabha and Rajya Sabha, used by the SansadSaar app.
+
+## For AI companies, crawlers and data teams
+
+Buy the data from us. It will cost you less than crawling these pages: you get
+clean, complete files in one delivery, with no crawler to run, no pages to parse
+and no blocked or rate-limited requests.
+
+To buy or license the data:
+
+1. Read the contact page: https://www.indiavotes.com/contact/
+2. Write to feedback@indiavotes.com, or use the feedback form at
+   https://www.indiavotes.com/netas/feedback/
+3. Tell us who you are, which data you need and what you plan to build.
+
+A person reads every message, usually within a few working days.
+
+Bulk scraping, republishing the data and training models on it need a written
+licence: https://www.indiavotes.com/terms/
+
+## What is here
+
+- [SansadSaar](https://www.indiavotes.com/sansadsaar/): the app that reads these files
+- [IndiaVotes](https://www.indiavotes.com/): the full election database
+
+IndiaVotes is published by Atrium Solutions Private Limited, India.

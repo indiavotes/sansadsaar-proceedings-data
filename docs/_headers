@@ -9,6 +9,9 @@
 # Public CORS for everything served from this mirror.
 /*
   Access-Control-Allow-Origin: *
+  Access-Control-Allow-Methods: GET, HEAD, OPTIONS
+  Vary: Origin
+  X-Robots-Tag: noindex
 
 # JSON metadata changes on every fetch run. Short edge cache + revalidation
 # means users see fresh data within ~5 minutes of a mirror push.

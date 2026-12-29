@@ -1,15 +1,11 @@
-# Worker + Static Assets deploy config for the proceedings data mirror
-# (debates + questions).
+# Plain files, served straight from Cloudflare's asset server. Requests to static
+# assets are free; a request that runs a Worker script is billed. Until 29 Dec 2026
+# `run_worker_first = true` ran a script on every file only to add CORS headers, and
+# the 27 Dec 2026 invoice charged for about 90 million of them. CORS, caching and
+# noindex now come from docs/_headers. Never set `run_worker_first = true` here.
 #
-# Why a Worker now (was pure static assets until 2026-05-16):
-# wrangler-deployed Workers Static Assets doesn't process `_headers`
-# the way CF Pages or the legacy GitHub-integrated build did. After
-# the cf-sync migration to wrangler, CORS stopped being applied to
-# responses, breaking cross-origin fetches from
-# sansadsaar.naklitechie.com to this mirror. src/index.js wraps the
-# assets handler and injects `Access-Control-Allow-Origin: *` (plus
-# the GET/HEAD/OPTIONS allowed-methods bits) on every response. See
-# src/index.js for the full rationale.
+# The script runs for one path only: netas-data.tar.gz is over the 25 MiB asset cap,
+# so src/index.js streams it from GitHub.
 
 name = "sansadsaar-proceedings-data"
 main = "src/index.js"
@@ -18,9 +14,5 @@ compatibility_date = "2026-05-14"
 
 [assets]
 directory = "./docs"
-binding = "ASSETS"
 not_found_handling = "404-page"
-# Route every request through src/index.js BEFORE the asset server, so
-# the Worker can add CORS + intercept OPTIONS preflight. Without this,
-# the asset server replies first and the Worker never runs.
-run_worker_first = true
+run_worker_first = ["/netas-data.tar.gz"]

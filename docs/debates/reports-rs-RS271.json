@@ -1,0 +1,20 @@
+{
+  "records": [
+    {
+      "house": "rs",
+      "session": 271,
+      "date": "21/07/2026",
+      "date_iso": "2026-07-21",
+      "file_versions": [
+        {
+          "version": "floor",
+          "url": "https://cms.rajyasabha.nic.in/UploadedFiles/Debates/OfficialDebatesDatewise/Floor/271/2172026/20260721.pdf"
+        }
+      ],
+      "title": "Rajya Sabha · Session 271 · 21/07/2026"
+    }
+  ],
+  "count": 1,
+  "house": "rs",
+  "bucket": "rs-RS271"
+}
